@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """Expectant — static site generator."""
 
-import os, re, json, shutil, datetime
+import os, re, json, shutil, datetime, hashlib
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SITE_URL = "https://expectant.ephseed.com"
@@ -690,6 +690,17 @@ def strip_tags(s):
     return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", s)).strip()
 
 
+# /assets/* 는 Cloudflare Pages 에서 1년 immutable 캐시(\_headers)다.
+# 파일 주소에 내용 해시를 붙여야 CSS·JS 를 바꿔도 기존 방문자에게 새 파일이 전달된다.
+def asset_url(path):
+    try:
+        with open(os.path.join(ROOT, path), "rb") as f:
+            v = hashlib.md5(f.read()).hexdigest()[:8]
+    except OSError:
+        v = TODAY.replace("-", "")
+    return "/%s?v=%s" % (path, v)
+
+
 # ---------------------------------------------------------------- layout
 def layout(page_path, title, desc, body, keywords="", article=False, og_type="website"):
     r = rel(page_path)
@@ -749,7 +760,7 @@ def layout(page_path, title, desc, body, keywords="", article=False, og_type="we
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap">
-<link rel="stylesheet" href="{r}assets/css/style.css">
+<link rel="stylesheet" href="{css}">
 <script type="application/ld+json">{schema}</script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-VVCGWT08P0"></script>
@@ -808,8 +819,8 @@ def layout(page_path, title, desc, body, keywords="", article=False, og_type="we
 </main>
 
 {footer}
-<script src="{r}assets/js/search-index.js" defer></script>
-<script src="{r}assets/js/site.js" defer></script>
+<script src="{search_index}" defer></script>
+<script src="{site_js}" defer></script>
 {coupang_pool}
 {ad_script}
 </body>
@@ -817,6 +828,9 @@ def layout(page_path, title, desc, body, keywords="", article=False, og_type="we
 """.format(
         ad_top=AD_TOP, ad_side=AD_SIDE_TOP + coupang_rail(page_path) + AD_SIDE_BOTTOM,
         ad_script=AD_SCRIPT, coupang_pool=coupang_pool_json(page_path),
+        css=asset_url("assets/css/style.css"),
+        search_index="/assets/js/search-index.js?v=@IDX@",
+        site_js=asset_url("assets/js/site.js"),
         r=r, title=title, desc=desc, verify=verify_tags, og_extra=og_extra,
         adsense=ADSENSE_TAG,
         kw=('<meta name="keywords" content="%s">' % keywords) if keywords else "",
@@ -950,8 +964,14 @@ if __name__ == "__main__":
 
     # search index
     js = "window.SITE_INDEX = %s;" % json.dumps(INDEX_ENTRIES, ensure_ascii=False)
-    with open(os.path.join(ROOT, "assets/js/search-index.js"), "w", encoding="utf-8") as f:
+    idx_path = os.path.join(ROOT, "assets/js/search-index.js")
+    with open(idx_path, "w", encoding="utf-8") as f:
         f.write(js)
+    # 색인 파일은 페이지를 다 그린 뒤에 써지므로, 해시를 이 시점에 계산해 토큰을 바꿔 넣는다.
+    idx_v = hashlib.md5(js.encode("utf-8")).hexdigest()[:8]
+    for _p, _h in list(PAGES.items()):
+        if "@IDX@" in _h:
+            PAGES[_p] = _h.replace("@IDX@", idx_v)
 
     # ---------------------------------------------------------------- 날짜 확정
     # 문제: TODAY 를 그대로 쓰면 sitemap lastmod / datePublished / dateModified 가
