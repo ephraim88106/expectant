@@ -420,8 +420,8 @@
   "v": 2
  },
  "guide/index.html": {
-  "hash": "a54369bf48158d2af1994e51d1db46d2d577bff4770d8d93d5d17c060f812e1d",
-  "modified": "2026-11-28",
+  "hash": "086191c89e45983f6a1a322873023dee360daeb28d7fb5a9f9369c05377db45e",
+  "modified": "2026-11-30",
   "published": "2026-07-25",
   "v": 2
  },
@@ -474,8 +474,8 @@
   "v": 2
  },
  "guide/postpartum/index.html": {
-  "hash": "b478321ace01be229e0a8e3438784bd9735594ebcb0f2d405cb1455711dbce71",
-  "modified": "2026-11-28",
+  "hash": "d967c3aa74c15a2905e179600b97b721d41a14ebbd494aa3ff1687cf429f50f4",
+  "modified": "2026-11-30",
   "published": "2026-07-25",
   "v": 2
  },
@@ -489,6 +489,12 @@
   "hash": "dd86d3727e6afef49985e989080e88843970adb5d71089b373b39936100b217c",
   "modified": "2026-11-06",
   "published": "2026-11-04",
+  "v": 2
+ },
+ "guide/postpartum/newborn-umbilical-cord.html": {
+  "hash": "6c42479f1950b7217973c1c6cbfe1afb1b1ee5f6addf929eee2d00e4127222fa",
+  "modified": "2026-11-30",
+  "published": "2026-11-30",
   "v": 2
  },
  "guide/postpartum/nipple-pain-mastitis.html": {
@@ -564,8 +570,8 @@
   "v": 2
  },
  "guide/postpartum/weaning-milk-drying.html": {
-  "hash": "ea40c0df2867e652d199e93e8782b990622c28168fa2e83a27647c8084f5130b",
-  "modified": "2026-11-28",
+  "hash": "8c9781c8f0c61c3ce3240f812e7619abc7489b91ede32a1dc265e29cb5f7532a",
+  "modified": "2026-11-30",
   "published": "2026-11-28",
   "v": 2
  },

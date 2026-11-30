@@ -1,6 +1,6 @@
 {
   "_comment": "매일 21:00(KST) 자동 발행 대기열. status가 pending인 것 중 order가 가장 작은 항목을 발행한다. 발행 후 status를 published로 바꾸고 published_at을 기록할 것.",
-  "updated": "2026-11-28",
+  "updated": "2026-11-30",
   "items": [
     {
       "order": 1,
@@ -919,6 +919,16 @@
       "status": "published",
       "note": "자동완성 403 → WebSearch 대체",
       "published_at": "2026-11-28"
+    },
+    {
+      "order": 103,
+      "category": "postpartum",
+      "slug": "newborn-umbilical-cord",
+      "title": "신생아 배꼽 소독 해야 할까 — 탯줄 언제 떨어지는지와 진물 날 때 체크리스트",
+      "keywords": "신생아 배꼽 관리,탯줄 떨어지는 시기,신생아 배꼽 소독,배꼽육아종",
+      "status": "published",
+      "note": "pending 없어 신규 추가. 자동완성 403 → WebSearch 대체",
+      "published_at": "2026-11-30"
     }
   ]
 }
