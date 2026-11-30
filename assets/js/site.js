@@ -419,6 +419,13 @@
       var whyEl = slot.querySelector('[data-coupang-why]');
       if (whyEl) whyEl.textContent = p.why;
       var priceEl = slot.querySelector('[data-coupang-price]');
+      if (!priceEl && p.price && nameEl) {
+        // 기존 배너형 마크업에는 가격 자리가 없다 — 이미지 상품이 걸리면 그 자리에 만들어 넣는다.
+        priceEl = document.createElement('span');
+        priceEl.className = 'reco__price';
+        priceEl.setAttribute('data-coupang-price', '');
+        nameEl.parentNode.insertBefore(priceEl, nameEl.nextSibling);
+      }
       if (priceEl) {
         if (p.price) {
           priceEl.textContent = Number(p.price).toLocaleString('ko-KR') + '원';
