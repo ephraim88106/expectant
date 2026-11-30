@@ -792,6 +792,13 @@ a.chip:hover { background: var(--rose-100); color: var(--rose-600); border-color
   border-radius: var(--r-md); padding: 6px; display: grid; place-items: center;
 }
 .reco__frame iframe { border-radius: 8px; display: block; }
+.reco__frame a { display: block; width: 100%; }
+.reco__frame img { display: block; width: 100%; height: auto; border-radius: 8px; }
+.reco__price {
+  display: inline-block; margin-top: 8px;
+  font-size: 1.02rem; font-weight: 800; color: var(--rose-600); letter-spacing: -.02em;
+}
+.reco__price[hidden] { display: none; }
 .reco__label {
   display: inline-block; font-size: .68rem; font-weight: 800; letter-spacing: .09em;
   text-transform: uppercase; color: var(--rose-600);
@@ -805,6 +812,40 @@ a.chip:hover { background: var(--rose-100); color: var(--rose-600); border-color
   .reco { grid-template-columns: 1fr; justify-items: center; text-align: center; gap: 16px; }
   .reco__body b { margin-top: 0; }
 }
+
+/* ---------- 16b. 상품 카드 그리드 (쿠팡 파트너스) ---------- */
+.pgrid {
+  display: grid; gap: 18px;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+}
+.pcard {
+  display: flex; flex-direction: column; overflow: hidden;
+  background: var(--white); border: 1px solid var(--border); border-radius: var(--r-lg);
+  text-decoration: none; color: inherit;
+  transition: transform .22s var(--ease), box-shadow .22s var(--ease), border-color .22s var(--ease);
+}
+.pcard:hover {
+  transform: translateY(-3px); box-shadow: var(--shadow-md); border-color: var(--rose-200);
+}
+.pcard__img { display: block; aspect-ratio: 1 / 1; background: var(--white); border-bottom: 1px solid var(--border); }
+.pcard__img img { display: block; width: 100%; height: 100%; object-fit: contain; padding: 8px; }
+.pcard__body { display: flex; flex-direction: column; gap: 7px; padding: 15px 16px 18px; }
+.pcard__badge {
+  align-self: flex-start; font-size: .66rem; font-weight: 800; letter-spacing: .05em;
+  color: var(--sage-600); background: var(--sage-100); padding: 3px 9px; border-radius: var(--r-full);
+}
+.pcard__name { font-size: .95rem; line-height: 1.45; letter-spacing: -.02em; color: var(--ink-900); }
+.pcard__price { font-size: 1.04rem; font-weight: 800; color: var(--rose-600); letter-spacing: -.02em; }
+.pcard__why { font-size: .82rem; line-height: 1.55; color: var(--text-muted); }
+.pcard__cta {
+  margin-top: auto; padding-top: 6px;
+  display: inline-flex; align-items: center; gap: 5px;
+  font-size: .82rem; font-weight: 700; color: var(--rose-600);
+}
+.pcard__cta svg { width: 13px; height: 13px; }
+.pcard:hover .pcard__cta svg { transform: translateX(3px); }
+.pcard__cta svg { transition: transform .22s var(--ease); }
+.pdisc { margin-top: 18px; font-size: .72rem; color: var(--ink-400); }
 
 /* ---------- 17. Disclaimer ---------- */
 .disclaimer {
@@ -875,6 +916,14 @@ a.chip:hover { background: var(--rose-100); color: var(--rose-600); border-color
   color: var(--ink-400); text-transform: uppercase; margin-bottom: 7px;
 }
 .rail__coupang iframe { margin-inline: auto; border-radius: 6px; }
+.rail__coupang a { display: block; }
+.rail__coupang img { width: 100%; height: auto; border-radius: 6px; display: block; }
+.rail__name {
+  display: block; margin-top: 7px; font-size: .68rem; font-weight: 700;
+  line-height: 1.4; color: var(--ink-700); word-break: keep-all;
+}
+.rail__price { display: block; margin-top: 3px; font-size: .74rem; font-weight: 800; color: var(--rose-600); }
+.rail__price[hidden] { display: none; }
 .rail__disc {
   margin-top: 7px; font-size: .56rem; line-height: 1.4;
   color: var(--ink-300); word-break: keep-all;

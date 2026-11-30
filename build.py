@@ -264,6 +264,55 @@ COUPANG_PRODUCTS = {
     "pillow":   {"name": "해피테일즈 임산부 바디필로우", "iframe": "https://coupa.ng/cojGD8",
                  "link": "https://link.coupang.com/a/fGbgJ3o4oC",
                  "why":  "옆으로 누워 자야 하는 시기의 바디필로우"},
+
+    # ---- 2026-11-30 추가: 출산 준비·산후 회복·보온 9종 ----
+    # 쿠팡 파트너스 Open API(products/search)로 조회한 실제 상품명·가격·이미지·파트너스 링크.
+    # API 키는 이 파일에 넣지 않는다. 로컬(ephraim/)에서만 조회하고 결과값만 옮겨 적는다.
+    "pad":      {"name": "디펜드 여성용 맘스 안심패드 산모전용 성인기저귀", "price": 6600,
+                 "rocket": True,
+                 "img":  "https://ads-partners.coupang.com/image1/CfgZD_hiKiJj4aVhCbo_omXCVgSYRtNDwTZzYD0dT3Az8lV0G_x3rzSxQLfVSE1Y6r0ifC3f4nwkSB31KqHsI32ADJqDDiYzfMatpGjvB8QJPC5CcDYgjrsb8IwYBaKaXCrHq8jpIZXzQuLs1rE89d4L3qW1-D8ZUaLQYjeXyKDW1PVbdhtQ387yqhYe408-089Z5F73L-Vjq9vQVAK44VbsWOvlvY7eaK5BBJA1Cm2Vguc8fRhH3OCvWWtKtWQ9apLemj-pQ2UMQblXexJ4i-gxDAMdGdys7nPlqgpyxXIbQqhsUiiUW7rL3VTcVbRw93c41j1XeW2YWMXpC3y29uWmJGtjMr8yHEJBVdpTXtPXl16F4dEIuRLrnjSzeqcqE8wl-vSeRI5yoJ748tnxrQ4bIVj4V3LqsWFoiIBWQpwgZ5DQyeu8HD4edZ1kjmKpAXj41z_1hVvy9sjGqDcW3zCF13ft4LhvJ_vwADqjwfQ2os9DDT0UtPIek-yMpP4JNj2V6gE8a_W_PcGgW-yvLIr3QA==",
+                 "link": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&pageKey=7470701677&itemId=20559239316&vendorItemId=86602846631&traceid=V0-153-d920d6cc8b93015c&requestid=20261130232755699002558150&token=31850C%7CMIXED&pt=0&slot=2",
+                 "why":  "출산 직후 오로가 많을 때 쓰는 산모용 패드"},
+    "gauze":    {"name": "오즈맘 유아동용 캐릭터 가제 손수건 10p 세트", "price": 18900,
+                 "rocket": True,
+                 "img":  "https://ads-partners.coupang.com/image1/x3EB1yvydJdFeQP0xwwdpybfHh5jBWlHXqAo1r4K-M4P3TW0UIydkB8UEWTGYgmbghD82cjsr4pjyjtQHeQbAT1ZtJU5m0M0y2rGXBbEMFq3g5aTIDBwQuP-Ffwnz_WtzNxN31ROuqiMmTkkkPa37KIQqb_mm465ZGJOMT8p6wy_Nx2UvM4KS7aWjnE_lZonFuxuKse5WsR4fX4XSwVNHtd_Ug9N6cNuafVMLPuaKZMrn-1VQ9f6I7WwUGBBeU04FEPCvHdq9tpBbPZCoSOb0VWEZervkCGf9ZNH01evsagNzMyhOI_EnJ7qVb474FrkcXPQhuaFMJDYa6BCRgrctJC06stlGmx3rSyaKaundnn5WXluJaSHchTcMQIgbUVaMI66lxvstNTBBsz1cVHAe1Bnielr-6s2GwAlPro8dA4w3xqirRuC9Vm_TtsUCXoyCxvsHZHqxfbGoTqbFB0M8SRH2STpbCDnKOlh9fmAX-wJ6J-t7jY3Tu3tLhlaaaR3-0tAOg_FoP3J0MJ_v8wiw36S7MLrLleE69q_ahUollCXF8g9DqQTmg3mdroCfuV28Wf_RX7B0MZXfp8pxpa65SSCmQ==",
+                 "link": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&pageKey=117235005&itemId=21721679983&vendorItemId=95612160065&traceid=V0-153-05f42b25740d56b7&clickBeacon=5f5c00d0-ecca-11f1-9e84-40ecad7eda8d%7E3&requestid=20261130232855153149219858&token=31850C%7CMIXED&pt=1&slot=1",
+                 "why":  "신생아 목욕·수유 뒤에 닦아 쓰는 가제 손수건 10장"},
+    "swaddle":  {"name": "오가닉붐 유기농 직사각형 조리원 사계절 속싸보", "price": 12400,
+                 "rocket": True,
+                 "img":  "https://ads-partners.coupang.com/image1/66NLmXoA2647TwM4673uf0Nu7UKBnaUovOtiAJdcUf-HcDSIBMF1fz_MXgHcFrd_N-qvLZQlqsazNOHxN4LK9RfX_V1FEoxhXKNZTEj_yi6hY3AeqSssDK6hVjv7X_VvBGZCVn9-FuJrP1Sb9WvGAXln4MwvOpE_kWFbiVcxs-EdeafeGPm3Lr4TOyLw6ejjWLznh2ijjELf5g-nv63G-o7rK2PHNKpHpjsugNa1-Fe_Ba6FQ47UJYhvSG0xe2x2Jhdt1EuEc3y6ltr6JVyZ6-iFFrzUJ9Cc_Re41sXP5Ysbxm8kJ6QIez9jMdWCy7w_P7T-Kh-8rGBCWcdJ4q8kYPr84imGKUjWkXeeyHR5vtfNxgGlwiqQVzfexud4JMR53OUnhSJAEeSvTPlK_bs7h94CQ6OnOkdn3yQuckbso43KqIEyHuZVIQHnOMYCM2NWtcWc859S7OE6bei2MiIjjYmRgFA5feCSwxnmt84GiSwOULN5nV_pnuGWBVNsRxv5RieX61nkQMJVwWS0-tG4OvW84rhFxSoK4bDH6VoRmQ==",
+                 "link": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&pageKey=330539939&itemId=1056373749&vendorItemId=5529358003&traceid=V0-153-85d09c949ee34a5d&requestid=20261130232856996149210101&token=31850C%7CMIXED&pt=0&slot=6",
+                 "why":  "신생아를 감싸 안정시키는 사계절 속싸개"},
+    "bottle":   {"name": "살림백서 베이비 앤 키즈 포밍 아기 젖병세정제 무향, 2개, 500ml", "price": 9900,
+                 "rocket": True,
+                 "img":  "https://ads-partners.coupang.com/image1/JkiAOVFZSfQiNhtbJks6REEYfcTI7riURHID3ntfsPff8GJXf2ef75iJGy15v93DMFLxsJngQEVD0y3K0xXCOBq63RfGEAaYcpsdE-zV8yPzd7L_SEesqOHTKKqMgW-gUlQwjvRuGrdMdq7Qh4IUTTQYfV3yC1OPDVfwZMYC-GzVjsSRM0WpY60yJPe81Wdc4bwJ1u8I_fgIzAEJvmSi3ctTBUliITZd_IdRqfhYHnEvgQLUBcZ6k2_LgOuZac-IBMNysudej-Xw0fb6Yxb1_Ai8qI9QAzIjoPb0zNSR7XO99ebBUYgbEqceeVcyqt1QM_13XoK3F-vgUC5ayWOe38_AW1yU5K4-Vv_OROrsJVrsSMyRHggr7dsAft7rp_zZ7e5H6Um5QD5lpCZIGFlTLpHWwERgZElTLqZpwkxcFmcbdv-NUvPPpnrXzS4q-vglaJkzKlWankhcn7YtLtyp1ogomzOnxQEFaaYJ0zBGqCQvaHOpv3sK7jCO6RKjY-_ag4ItkL_kWzTE",
+                 "link": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&pageKey=6930219491&itemId=16767323070&vendorItemId=83948593969&traceid=V0-153-c685ae75c5d1f458&clickBeacon=613eca90-ecca-11f1-a0ac-8e628ad3cea3%7E3&requestid=20261130232858364188176858&token=31850C%7CMIXED&pt=1&slot=1",
+                 "why":  "젖병·유축기 부품을 씻는 무향 젖병세정제 2입"},
+    "sitz":     {"name": "비타그램 코드제로 무선 좌욕기 + AA건전지 2개 + 온도 스티커 + 쑥팩 30포", "price": 19900,
+                 "rocket": True,
+                 "img":  "https://ads-partners.coupang.com/image1/5YcRFARckNbbZYoP5QxpCrOP9QDH56hNkOO_m36edHHGyMY10poYiUmVMZ4znV9ql1tHOrBwNnYalZXhWDD6SN3jIjhuAxYQVtDQs-Oq8Tr0phAaciBbT-iPPbmvdSckLOgcpEetuX3my_Rqj9tkYFgWMoLfRD2eCKvVP8gojP9_dk-YXVojD1zgKHfrgebj_fxhP_GsvJKldW9m4kY0tttotES3VL_h-ZwE0_hHUDV77W19pobewkdRYCfexPHvarCgxDBGdzX18JAEG2wjaw2WPR3Jwrcz4417xVXG5bjctf3wzV1cbeREAG0RskUR4jP9FxmcZYwKWM9rsXnwjd7WZbMGF83k6zVERKLEekqDAmGM-C4B5xG0uSeWjwI1Vtms9YEsljFa3-zkDi5g4RU77DnT4cDOo0zDFW_NxWEMr9qiKiHyAp7gNeW9oMaGVjBIglS0iE8RZErpqhwA6nyrcg89089vZ63-xoY3so28G0u4jVaXHwHP4rufTh1CmL6QMbgvaANifDpnrPJOYip_heqjhny0vgcVGQmaI85n9iug",
+                 "link": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&pageKey=8520308630&itemId=7882715358&vendorItemId=75172226086&traceid=V0-153-3b0d15456bbc00d0&requestid=20261130232859760155651250&token=31850C%7CMIXED&pt=0&slot=2",
+                 "why":  "회음부 상처 회복에 쓰는 무선 좌욕기와 쑥팩"},
+    "donut":    {"name": "마더스베이비 O! 산모쿠션", "price": 16900,
+                 "rocket": True,
+                 "img":  "https://ads-partners.coupang.com/image1/2anZSwJRauTtCoCk2aNamqzA5B9zmHZc2rrJOeYNALfDX21wOzUkFvaEcymzAJkamyMnbWN44-FuVKZoPwpboI8rrVYeQX8UcsgqBpbngNhZA2nlF8ytyrUJeXB7BquHxTzElFxnWSQFt3e0fhAb0B6x-4sfEl_HsVqAc-BTW-ggyem-IdbBICjkZll6nuHcDFGgzHfJeOH1a9y8NeUJ1tqJcVEHZNDP_L8d_Qx7JyC-ssgUX0Gzd6zzOnUf0Hm7FlpYOWWsCxtXzuJeV6EgYLDU06IPdWHXf4is2K3IgrTgzdp-nNMZ5uRgxGlIxM-FiORNRwXsxCufnbFuDjVCU2MLe1CnEIdiV68Bys5Lp2rxlUEsGVFfhhEHdaoIsNsWlyRM-UdcLH8CUNcn5tsUKm7oPg3UjTltO8NZn6DPars-5ZWl2H_klDK1ASEeLHJ1mGR1_XeeWTxLBc-b3yqDCcv5vNVLWVNCE6i4vMNUywCMKnqGi_iTE9K-9W2Knfx38oIEGrXLiL5ooix3",
+                 "link": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&pageKey=24703850&itemId=24915159068&vendorItemId=91921542722&traceid=V0-153-54514edf08c6f068&requestid=20261130232901133188177197&token=31850C%7CGM&pt=0&slot=1",
+                 "why":  "앉을 때 회음부 압박을 덜어주는 도넛형 산모방석"},
+    "wrist":    {"name": "아나파 2중 압박 손목보호대 1개", "price": 15900,
+                 "rocket": True,
+                 "img":  "https://ads-partners.coupang.com/image1/OFVUOuRARRYP6VLFOPxY9hyvhk-cyWaM9v3s73gNFO9cI903jTw3vJA1f6J2cZhu2FiG5v0sSMEHnBE1Cp36LBojT-a83C5LKGPJkVwdgUkFw7fs5Jb3nqvIBQ7Lf6VRkI2BZ23sSsAyapaJoBN2RG-KulKaN80uxnIwsXxxSnpvmYkPcg7wVxL8QSK7pknfiufMeqyVTKa44LrWFIS9R0vvmYh62rEFon0q07KmfUg3aWK1by7eEmKfssKfVnx4YXUHCx6YpUC9gn4gyxxUwD_rG_H4avOmddueDBo7f98ezF8KM7kVW6wXaNaI2PGBi7CX96P3JSIRKE6Aw3EQVlj_0HN_kGsrnFiPzIZdg-q-WD2Z97VH_Kt6dVJDibAy4arJq6K73_EjU9LWhmcPjPAzBK-I-51EQVhZsxgGAQ9AkYoHTjMAm1ii_UWstQ60rAQQWA5Iy4ICWnOLxXXJ4luiFNZEC44X_1ApBMPeaEO39xlWKmT0LTlMtn_Ds81MDMMmBD9pR7WUlnMgGcysOWIHsRtlyq0=",
+                 "link": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&pageKey=7353116442&itemId=18926698813&vendorItemId=89059893444&traceid=V0-153-5cc5dcb1dfd7638f&clickBeacon=63bcc2e0-ecca-11f1-bf8a-4bd562ccaf93%7E3&requestid=20261130232902513278848263&token=31850C%7CMIXED&pt=1&slot=1",
+                 "why":  "수유와 육아로 반복되는 손목 통증을 잡아주는 보호대"},
+    "nippad":   {"name": "네이쳐러브메레 오리지널 수유패드", "price": 7900,
+                 "rocket": True,
+                 "img":  "https://ads-partners.coupang.com/image1/9pVga8upeWH2QGeq9iTExX2_7TT2JGMaNDUJEiv8xbxhMdtn_TuqmDJBwdcW08m5F1UYOKqLldZA76Is32vUZqA51qRmvGzwj-1CtdMXCS0ke9njkGSCoyRg0dFYWPfp1VAWunqWwIryepiGRp08_ON6v-DbUgNOIROHX6jgwobNTOlT6RijjZ9oyMgANhmWzKYiYGqZky0xncitmlHRirWn9PAENskhFnTAkkwbasieKV8FdnKp4whGVbovKA5my-HktuLXHKaErRavHBXtj3FonHFOP88bndfcg4K-S0D7OL8q_tL_r7hXZKxe6RktTqkAywGYutfE3BUbGu85yBl05Hq3g7qo-2v57zkFxy2QG9zpsbBKonUG352n3-29gndb0edMU-wBcFxg4lpiaMO-nH6UM0r5rQw-lAU041C9ItmjIk2trBQhX7i32FHBg5JToY4YFb6L5nZgAmQJwj-p6-pNpob-uXFf0txj-57Pz9mNo0wi4MvnF4cJWNERrhIXLnDhlVVRC3VaVwxD",
+                 "link": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&pageKey=52916351&itemId=28750117931&vendorItemId=95689068030&traceid=V0-153-96446c3fe215ca71&requestid=20261130232904005192891727&token=31850C%7CMIXED&pt=0&slot=3",
+                 "why":  "수유 중 젖은 옷을 막아주는 일회용 수유패드"},
+    "tights":   {"name": "마더라이크 임산부 기모타이즈 임부레깅스", "price": 5900,
+                 "rocket": True,
+                 "img":  "https://ads-partners.coupang.com/image1/7Vhp7g2utgtYgJK07awiIy6Ec1bBdqQ2_7mFLuLMbwiP32bTIU7eVKbjtbbG8duDuGTyGUE1QT0GgxXWoFPabtEDPa7RBgUrbuMd4-t28M0dr8QVGBLPhIYy8ddunfcYKDpWGqHFHuSJNggXsx2Xv2NzE1t6NBIBr_jfvbUvNTa3PUV2qFlmf4QmIEoPVGSyExrMYCPi82qTUNNLewjVaBlaFjC27Pqc7Cj36-JeKbZjRNShOx0oZjPnvjMYDyKSUpYSn_3jECTDa9pC2vlpNvnW-0c5XFCmck5o5ZHqqZgQA6nmJS3LdW3mRjFQkT6VnMsAM4OCXrbqXyKiFiNqSMWQosliM8i7PKBFriKKb1gb3tpYRaaowFDOwjbPcb88ywQCteoaVo9r7g8NAbj-dsOVao4WAK0IywDsAJUORomZrttfwT9atIZUOSjnVBqcAnh8gN3u35iM9qI6AEQS4esLyTRwny89CCj7y-G-UJuUylwWCTp2z88OpKNUbgt4H15hGrPzRZ4pMZgA4-NYsXrSJfqN-FhzdYs5MeJ-8cXtRq4-",
+                 "link": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&pageKey=9788619587&itemId=29307387059&vendorItemId=96222675564&traceid=V0-153-e0c423a6b608204d&requestid=20261130232905493051773288&token=31850C%7CMIXED&pt=0&slot=2",
+                 "why":  "배가 불러도 편하게 입는 임산부 기모 타이즈"},
 }
 
 # 페이지별 상품 매칭 (정확히 일치하는 경로를 먼저 본다)
@@ -285,6 +334,9 @@ COUPANG_EXACT = {
     "guide/postpartum/index.html":         "lacto",
     "tools/index.html":                    "calendar",
     "404.html":                            "book",
+    # 2026-11-30: 중기·막달 보온이 필요한 페이지에는 임부 기모 타이즈
+    "symptoms/second-trimester.html":      "tights",
+    "symptoms/third-trimester.html":       "tights",
 }
 
 COUPANG_MATCH = [
@@ -311,18 +363,20 @@ COUPANG_POOL = [
     ("pregnancy-test/",            ["folate", "letter", "vitamin", "calendar", "book"]),
     ("symptoms/very-early",        ["folate", "vitamin", "calendar", "book"]),
     ("symptoms/first-trimester",   ["coffee", "folate", "fiber", "vitamin", "tooth"]),
-    ("symptoms/second-trimester",  ["pillow", "cream", "tooth", "warmer", "fiber"]),
-    ("symptoms/third-trimester",   ["tea", "warmer", "pillow", "daily", "calendar"]),
-    ("symptoms/",                  ["calendar", "book", "pillow", "cream", "daily"]),
+    ("symptoms/second-trimester",  ["tights", "pillow", "cream", "tooth", "warmer", "fiber"]),
+    ("symptoms/third-trimester",   ["tights", "tea", "warmer", "pillow", "daily", "calendar"]),
+    ("symptoms/",                  ["tights", "calendar", "book", "pillow", "cream", "daily"]),
     ("tools/test-timing",          ["folate", "letter", "calendar", "book"]),
     ("tools/",                     ["calendar", "daily", "book", "folate"]),
     ("guide/preparation/",         ["folate", "vitamin", "calendar", "book"]),
     ("guide/health/",              ["vitamin", "fiber", "tooth", "coffee", "lacto"]),
-    ("guide/birth/",               ["warmer", "daily", "pillow", "book"]),
-    ("guide/postpartum/",          ["lacto", "fiber", "daily", "book"]),
+    ("guide/birth/",               ["pad", "gauze", "swaddle", "bottle", "warmer", "daily", "pillow", "book"]),
+    ("guide/postpartum/",          ["sitz", "donut", "wrist", "nippad", "lacto", "fiber", "daily", "book"]),
 ]
 ALL_KEYS = ["book", "calendar", "folate", "letter", "vitamin", "daily", "pillow",
-            "cream", "tooth", "fiber", "coffee", "warmer", "tea", "lacto"]
+            "cream", "tooth", "fiber", "coffee", "warmer", "tea", "lacto",
+            "pad", "gauze", "swaddle", "bottle", "sitz", "donut", "wrist",
+            "nippad", "tights"]
 
 
 def coupang_pool_for(page_path):
@@ -349,7 +403,28 @@ def coupang_for(page_path):
 
 # 레일에는 본문과 다른 상품을 띄워 노출 슬롯을 두 배로 쓴다
 RAIL_ORDER = ["cream", "tooth", "fiber", "pillow", "tea", "warmer", "calendar",
-              "lacto", "vitamin", "coffee", "daily", "book", "folate", "letter"]
+              "lacto", "vitamin", "coffee", "daily", "book", "folate", "letter",
+              "pad", "gauze", "swaddle", "bottle", "sitz", "donut", "wrist",
+              "nippad", "tights"]
+
+
+def won(n):
+    """6600 -> '6,600원'"""
+    try:
+        return format(int(n), ",") + "원"
+    except (TypeError, ValueError):
+        return ""
+
+
+def coupang_media(p, w=120, h=240):
+    """상품 미디어 — 이미지가 있는 상품(API 조회분)은 이미지 카드로, 나머지는 coupa.ng 배너 iframe 으로."""
+    if p.get("img"):
+        return ('<a class="reco__img" href="%s" target="_blank" rel="nofollow sponsored noopener">'
+                '<img src="%s" alt="%s" loading="lazy" width="160" height="160"></a>'
+                % (p["link"], p["img"], esc_attr(p["name"])))
+    return ('<iframe src="%s" width="%d" height="%d" frameborder="0" scrolling="no" '
+            'referrerpolicy="unsafe-url" browsingtopics title="%s"></iframe>'
+            % (p["iframe"], w, h, esc_attr(p["name"])))
 
 
 def coupang_rail_for(page_path):
@@ -357,7 +432,7 @@ def coupang_rail_for(page_path):
     idx = sum(ord(c) for c in page_path) % len(RAIL_ORDER)
     for i in range(len(RAIL_ORDER)):
         cand = COUPANG_PRODUCTS[RAIL_ORDER[(idx + i) % len(RAIL_ORDER)]]
-        if cand["iframe"] != primary["iframe"]:
+        if cand.get("link") != primary.get("link"):
             return cand
     return primary
 
@@ -367,17 +442,22 @@ def coupang_rail(page_path):
     return """
   <div class="rail__coupang" data-coupang-slot="rail">
     <span class="rail__label">추천 상품</span>
-    <iframe src="{iframe}" width="120" height="240" frameborder="0" scrolling="no"
-            referrerpolicy="unsafe-url" browsingtopics title="{name}"></iframe>
+    <div class="rail__media" data-coupang-media>{media}</div>
+    <b class="rail__name" data-coupang-name>{name}</b>
+    <span class="rail__price" data-coupang-price{price_hidden}>{price}</span>
     <p class="rail__disc">{disc}</p>
   </div>
-""".format(iframe=p["iframe"], name=esc_attr(p["name"]), disc=COUPANG_DISCLOSURE)
+""".format(media=coupang_media(p), name=esc_attr(p["name"]),
+           price=won(p.get("price")), price_hidden="" if p.get("price") else " hidden",
+           disc=COUPANG_DISCLOSURE)
 
 
 def coupang_inline(page_path):
     """본문 안에 들어가는 추천 상품 박스 — 모바일 포함 모든 화면에서 보인다."""
     p = coupang_for(page_path)
-    return """
+    if not p.get("img"):
+        # 기존 배너(coupa.ng) 상품 — 마크업을 그대로 두어 본문 날짜 해시가 흔들리지 않게 한다.
+        return """
 <aside class="reco" aria-label="추천 상품" data-coupang-slot="inline">
   <div class="reco__frame">
     <iframe src="{iframe}" width="120" height="240" frameborder="0" scrolling="no"
@@ -394,6 +474,71 @@ def coupang_inline(page_path):
 </aside>
 """.format(iframe=p["iframe"], name=esc_attr(p["name"]), why=esc_attr(p["why"]),
            link=p["link"], disc=COUPANG_DISCLOSURE)
+    # API 조회 상품 — 이미지·가격을 함께 보여주는 카드형
+    return """
+<aside class="reco reco--card" aria-label="추천 상품" data-coupang-slot="inline">
+  <div class="reco__frame" data-coupang-media>{media}</div>
+  <div class="reco__body">
+    <span class="reco__label">추천 상품</span>
+    <b data-coupang-name>{name}</b>
+    <span class="reco__price" data-coupang-price>{price}</span>
+    <p data-coupang-why>{why}</p>
+    <a class="btn btn--ghost btn--sm" data-coupang-link href="{link}" target="_blank" rel="nofollow sponsored noopener">
+      쿠팡에서 보기</a>
+    <p class="reco__disc">{disc}</p>
+  </div>
+</aside>
+""".format(media=coupang_media(p), name=esc_attr(p["name"]), why=esc_attr(p["why"]),
+           link=p["link"], disc=COUPANG_DISCLOSURE, price=won(p.get("price")))
+
+
+# ---------------------------------------------------------------- 상품 카드 그리드
+def product_cards(keys, title, lead=""):
+    """지정한 상품들을 이미지·가격·파트너스 링크가 달린 카드 그리드로 렌더한다."""
+    cards = []
+    for k in keys:
+        p = COUPANG_PRODUCTS[k]
+        badge = '<span class="pcard__badge">로켓배송</span>' if p.get("rocket") else ""
+        price = '<span class="pcard__price">%s</span>' % won(p.get("price")) if p.get("price") else ""
+        cards.append(
+            '<a class="pcard" href="%s" target="_blank" rel="nofollow sponsored noopener">'
+            '<span class="pcard__img"><img src="%s" alt="%s" loading="lazy" width="240" height="240"></span>'
+            '<span class="pcard__body">%s<b class="pcard__name">%s</b>%s'
+            '<span class="pcard__why">%s</span>'
+            '<span class="pcard__cta">쿠팡에서 보기%s</span></span></a>'
+            % (p["link"], p["img"], esc_attr(p["name"]), badge,
+               esc_attr(p["name"]), price, p["why"], I["arrow"]))
+    return """
+<section class="section" id="products">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">%s 준비물</span>
+      <h2>%s</h2>
+      %s
+    </div>
+    <div class="pgrid">%s</div>
+    <p class="pdisc">%s</p>
+  </div>
+</section>
+""" % (I["bag"], title, ("<p>%s</p>" % lead) if lead else "", "".join(cards), COUPANG_DISCLOSURE)
+
+
+# 카테고리 허브에 붙일 상품 묶음 (2026-11-30 승인분 9종 중 8종 — 허브 상단은 이 그리드로 전부 노출)
+PRODUCT_HUBS = [
+    ("guide/birth/index.html", ["pad", "gauze", "swaddle", "bottle"], "출산 가방에 챙기는 준비물",
+     "출산 직전에 미리 사두면 좋은 네 가지입니다. 모두 로켓배송 상품이고, 가격은 조회 시점 기준입니다."),
+    ("guide/postpartum/index.html", ["sitz", "donut", "wrist", "nippad"], "산후 회복에 쓰는 용품",
+     "회음부 관리와 수유 첫 주에 바로 쓰게 되는 네 가지입니다. 모두 로켓배송 상품이고, 가격은 조회 시점 기준입니다."),
+]
+
+
+def apply_product_hubs(pages):
+    """허브 페이지 본문 끝에 상품 카드 그리드를 붙인다."""
+    for path, keys, title, lead in PRODUCT_HUBS:
+        if path in pages and "</main>" in pages[path]:
+            pages[path] = pages[path].replace(
+                "</main>", product_cards(keys, title, lead) + "</main>", 1)
+
 
 
 def esc_attr(s):
@@ -798,6 +943,10 @@ def entry(path, title, desc, cat, kw=""):
 if __name__ == "__main__":
     import content_pages
     content_pages.build(globals())
+
+    # 카테고리 허브(출산 준비·산후 회복)에 상품 카드 그리드를 붙인다.
+    # 날짜 해시 계산 전에 넣어야 본문 변경이 제대로 반영된다.
+    apply_product_hubs(PAGES)
 
     # search index
     js = "window.SITE_INDEX = %s;" % json.dumps(INDEX_ENTRIES, ensure_ascii=False)

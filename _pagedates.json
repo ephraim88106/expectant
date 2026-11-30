@@ -60,8 +60,8 @@
   "v": 2
  },
  "guide/birth/index.html": {
-  "hash": "25490ed477a6a255ae557e1dacebe30aa14aff4b37cab14d81f10c6c02986144",
-  "modified": "2026-11-20",
+  "hash": "6f9ff8be6e813e36ce9eb523e0651a9200a32444a041a6b50f5158f1d5c4f951",
+  "modified": "2026-11-30",
   "published": "2026-07-25",
   "v": 2
  },
@@ -474,7 +474,7 @@
   "v": 2
  },
  "guide/postpartum/index.html": {
-  "hash": "d967c3aa74c15a2905e179600b97b721d41a14ebbd494aa3ff1687cf429f50f4",
+  "hash": "20ccf774794952e616ae3f8846e974855451903f93b6968102db3807caf9db2e",
   "modified": "2026-11-30",
   "published": "2026-07-25",
   "v": 2
@@ -732,14 +732,14 @@
   "v": 2
  },
  "symptoms/second-trimester.html": {
-  "hash": "a1078da5dc954d9692d01f1d484bd270c84aca81303c90108051b97c7a6f7f21",
-  "modified": "2026-07-25",
+  "hash": "59ef17ed86bbb0cae46b6824c7a6041ea7769a53052a6c23b86c076d4eb7cd0a",
+  "modified": "2026-11-30",
   "published": "2026-07-25",
   "v": 2
  },
  "symptoms/third-trimester.html": {
-  "hash": "26f8372607c2da1ede909d60b18e594dd7a6768fc59dc9ac5313bdcfe50a58a9",
-  "modified": "2026-07-25",
+  "hash": "71af0f5d8ffaa76f687cb3d0322b803b3a9b3be60cf66b9c118c04f52c9fd1b8",
+  "modified": "2026-11-30",
   "published": "2026-07-25",
   "v": 2
  },

@@ -391,14 +391,42 @@
 
     $$('[data-coupang-slot]').forEach(function (slot) {
       var p = pick();
-      var frame = slot.querySelector('iframe');
-      if (frame && frame.getAttribute('src') !== p.iframe) frame.setAttribute('src', p.iframe);
-      if (frame) frame.setAttribute('title', p.name);
+      var media = slot.querySelector('[data-coupang-media]') ||
+                  slot.querySelector('.reco__frame') || slot.querySelector('.rail__media');
+      if (media) {
+        media.textContent = '';
+        if (p.img) {
+          var a = document.createElement('a');
+          a.className = 'reco__img';
+          a.href = p.link; a.target = '_blank'; a.rel = 'nofollow sponsored noopener';
+          var im = document.createElement('img');
+          im.src = p.img; im.alt = p.name; im.loading = 'lazy';
+          im.width = 160; im.height = 160;
+          a.appendChild(im); media.appendChild(a);
+        } else if (p.iframe) {
+          var fr = document.createElement('iframe');
+          fr.src = p.iframe; fr.width = 120; fr.height = 240;
+          fr.frameBorder = '0'; fr.scrolling = 'no';
+          fr.setAttribute('referrerpolicy', 'unsafe-url');
+          fr.setAttribute('browsingtopics', '');
+          fr.title = p.name;
+          media.appendChild(fr);
+        }
+      }
 
       var nameEl = slot.querySelector('[data-coupang-name]');
       if (nameEl) nameEl.textContent = p.name;
       var whyEl = slot.querySelector('[data-coupang-why]');
       if (whyEl) whyEl.textContent = p.why;
+      var priceEl = slot.querySelector('[data-coupang-price]');
+      if (priceEl) {
+        if (p.price) {
+          priceEl.textContent = Number(p.price).toLocaleString('ko-KR') + '원';
+          priceEl.hidden = false;
+        } else {
+          priceEl.textContent = ''; priceEl.hidden = true;
+        }
+      }
       var linkEl = slot.querySelector('[data-coupang-link]');
       if (linkEl) linkEl.setAttribute('href', p.link);
     });
