@@ -420,8 +420,8 @@
   "v": 2
  },
  "guide/index.html": {
-  "hash": "086191c89e45983f6a1a322873023dee360daeb28d7fb5a9f9369c05377db45e",
-  "modified": "2026-11-30",
+  "hash": "4e439c71a4b35d67571cd8bc937958a7261fe5ffd878fe14769b828834c4f55b",
+  "modified": "2026-12-01",
   "published": "2026-07-25",
   "v": 2
  },
@@ -474,8 +474,8 @@
   "v": 2
  },
  "guide/postpartum/index.html": {
-  "hash": "20ccf774794952e616ae3f8846e974855451903f93b6968102db3807caf9db2e",
-  "modified": "2026-11-30",
+  "hash": "f6252d5526857ae455dbbfe3d0c1223d041ce3390a4fded3fd398f22a496c44f",
+  "modified": "2026-12-01",
   "published": "2026-07-25",
   "v": 2
  },
@@ -492,8 +492,8 @@
   "v": 2
  },
  "guide/postpartum/newborn-umbilical-cord.html": {
-  "hash": "6c42479f1950b7217973c1c6cbfe1afb1b1ee5f6addf929eee2d00e4127222fa",
-  "modified": "2026-11-30",
+  "hash": "ec64cdeeb6a09967538f89b54b4437479f54050b7d570a19c847f19e4e4656d8",
+  "modified": "2026-12-01",
   "published": "2026-11-30",
   "v": 2
  },
@@ -549,6 +549,12 @@
   "hash": "9d8ff598608beefd8ab70af09623ae8139bece5b2bedea713a8074225e7d939e",
   "modified": "2026-11-04",
   "published": "2026-11-02",
+  "v": 2
+ },
+ "guide/postpartum/postpartum-sex.html": {
+  "hash": "f87a5c867cceccf89c2682bd9ce4e38216a2f0a8dac4b75dcfdbd8428c12145d",
+  "modified": "2026-12-01",
+  "published": "2026-12-01",
   "v": 2
  },
  "guide/postpartum/postpartum-swelling.html": {
