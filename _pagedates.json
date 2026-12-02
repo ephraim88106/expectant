@@ -420,8 +420,8 @@
   "v": 2
  },
  "guide/index.html": {
-  "hash": "4e439c71a4b35d67571cd8bc937958a7261fe5ffd878fe14769b828834c4f55b",
-  "modified": "2026-12-01",
+  "hash": "17a03d97f6ee4e99cd35ef002990558b4926ce630714f432c55e20dc05693ca0",
+  "modified": "2026-12-02",
   "published": "2026-07-25",
   "v": 2
  },
@@ -429,6 +429,12 @@
   "hash": "ba3d3d0b954d4be8410f13636e2deb16c60f8f975d4f710a5bd0ccaa2f850d0c",
   "modified": "2026-11-14",
   "published": "2026-11-09",
+  "v": 2
+ },
+ "guide/postpartum/birth-registration.html": {
+  "hash": "b6d557e81a5af64a235ed3afb0014b8b9e9b5c0ee88298c401d490cdfa1a544e",
+  "modified": "2026-12-02",
+  "published": "2026-12-02",
   "v": 2
  },
  "guide/postpartum/breastfeeding-medications.html": {
@@ -474,8 +480,8 @@
   "v": 2
  },
  "guide/postpartum/index.html": {
-  "hash": "f6252d5526857ae455dbbfe3d0c1223d041ce3390a4fded3fd398f22a496c44f",
-  "modified": "2026-12-01",
+  "hash": "01690c236fa97e74416225b399dfc4b52c77449b8f5767938af9904a9a150145",
+  "modified": "2026-12-02",
   "published": "2026-07-25",
   "v": 2
  },
@@ -552,8 +558,8 @@
   "v": 2
  },
  "guide/postpartum/postpartum-sex.html": {
-  "hash": "f87a5c867cceccf89c2682bd9ce4e38216a2f0a8dac4b75dcfdbd8428c12145d",
-  "modified": "2026-12-01",
+  "hash": "20ec595616b4e03d235f35ee023865cb218d9731e3984c8115195ee72724425b",
+  "modified": "2026-12-02",
   "published": "2026-12-01",
   "v": 2
  },
