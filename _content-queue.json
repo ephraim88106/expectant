@@ -1,6 +1,6 @@
 {
   "_comment": "매일 21:00(KST) 자동 발행 대기열. status가 pending인 것 중 order가 가장 작은 항목을 발행한다. 발행 후 status를 published로 바꾸고 published_at을 기록할 것.",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "items": [
     {
       "order": 1,
@@ -949,6 +949,16 @@
       "status": "published",
       "note": "pending 없어 신규 추가. 자동완성 403 → WebSearch 대체",
       "published_at": "2026-12-02"
+    },
+    {
+      "order": 106,
+      "category": "health",
+      "slug": "gestational-sac",
+      "title": "아기집 몇 주에 보이나 — 초음파 확인 기준과 안 보일 때 재검사 일정",
+      "keywords": "아기집 확인 시기,아기집 몇 주,심장박동 확인,임신 초기 초음파,아기집 안 보임",
+      "status": "published",
+      "note": "pending 없어 신규 추가. 자동완성 403 → WebSearch 대체",
+      "published_at": "2026-12-03"
     }
   ]
 }

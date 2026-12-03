@@ -239,6 +239,12 @@
   "published": "2026-08-02",
   "v": 2
  },
+ "guide/health/gestational-sac.html": {
+  "hash": "909211fd0d6d5e3df1e36c5904315b34755b2194e911a0d140daa17e22f4aaf4",
+  "modified": "2026-12-03",
+  "published": "2026-12-03",
+  "v": 2
+ },
  "guide/health/gum-bleeding-pregnancy.html": {
   "hash": "d20b33f8f1ae2e431d9d61f5b4775291ffcad73eb81d1cfa3cfdfea0caf0e050",
   "modified": "2026-11-12",
@@ -264,8 +270,8 @@
   "v": 2
  },
  "guide/health/index.html": {
-  "hash": "f1d75c6f7b8059179713a09d1dcc9fb099e2e3dcdacc343f94f1c7fa793abde7",
-  "modified": "2026-11-27",
+  "hash": "56785dacb36d01ed88bf28e3828253752060661487eb3c30acc6714dcceec030",
+  "modified": "2026-12-03",
   "published": "2026-07-25",
   "v": 2
  },
@@ -300,8 +306,8 @@
   "v": 2
  },
  "guide/health/pregnancy-acne.html": {
-  "hash": "d78f81f9c70444305c86d59491e9f9ce03d3fc54502ba002fff81d4b4a842e26",
-  "modified": "2026-11-27",
+  "hash": "d32060cfe9f8936273b2b43f58b61ffe0b5e80152eb188611d1f562836779d2f",
+  "modified": "2026-12-03",
   "published": "2026-11-27",
   "v": 2
  },
@@ -420,8 +426,8 @@
   "v": 2
  },
  "guide/index.html": {
-  "hash": "17a03d97f6ee4e99cd35ef002990558b4926ce630714f432c55e20dc05693ca0",
-  "modified": "2026-12-02",
+  "hash": "d5d03ee039d1e6018994d7ebf7fd7789baffe3ceb53485310c02cf04bc40b778",
+  "modified": "2026-12-03",
   "published": "2026-07-25",
   "v": 2
  },
