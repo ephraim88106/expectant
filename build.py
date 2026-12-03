@@ -438,6 +438,10 @@ COUPANG_MATCH = [
 
 # 페이지 주제별 후보군 — 접속할 때마다 이 안에서 무작위로 하나를 고른다
 COUPANG_POOL = [
+    # 2026-12-03: 구매 가이드 3편 — 접속할 때마다 그 글의 후보 상품 안에서만 돌게 한다
+    ("guide/birth/bottle-sterilizer", ["steril_steam", "steril_philips", "steril_hanil", "steril_yupang", "bottle_rack"]),
+    ("guide/birth/car-seat-newborn",  ["car_infant", "car_swivel", "car_todbi", "car_joie", "car_soonsung"]),
+    ("guide/birth/stroller-buying",   ["st_airboss", "st_rian_nest", "st_rian_solo", "st_joiero", "st_nuna"]),
     ("pregnancy-test/two-lines",   ["letter", "folate", "calendar", "book"]),
     ("pregnancy-test/reversal",    ["letter", "folate", "vitamin", "book"]),
     ("pregnancy-test/ultrasound",  ["letter", "calendar", "book", "daily"]),
