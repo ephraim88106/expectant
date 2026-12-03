@@ -86,6 +86,8 @@ def build(G):
 
     helpers = {k: G[k] for k in
                ("I", "callout", "keypoints", "table", "faq", "steps", "link")}
+    # 구매 가이드 글에서 쓰는 상품 카드 그리드 (build.pick_grid)
+    helpers["pcards"] = G["pick_grid"]
 
     queue = load_queue()
     arts = load_articles()

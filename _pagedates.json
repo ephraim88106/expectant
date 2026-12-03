@@ -23,6 +23,12 @@
   "published": "2026-09-02",
   "v": 2
  },
+ "guide/birth/bottle-sterilizer.html": {
+  "hash": "c9ceba6846fb1e9c53a843fe4fecb1d3fb9b772d97b75e2ffd54a4c677422200",
+  "modified": "2026-12-03",
+  "published": "2026-12-03",
+  "v": 2
+ },
  "guide/birth/breathing.html": {
   "hash": "cdf0b406c047ec59c7f18d991c39cca45c51096712789e1000878f57569e47d3",
   "modified": "2026-08-28",
@@ -33,6 +39,12 @@
   "hash": "ee2b298b4800a927995b70c68a24ae1eae121a9a28b769e980be96d09fc3167e",
   "modified": "2026-09-25",
   "published": "2026-09-24",
+  "v": 2
+ },
+ "guide/birth/car-seat-newborn.html": {
+  "hash": "2d98d078955eadc961a9c05a793d3fd2accfb73e8757121c9351cc920e2c516a",
+  "modified": "2026-12-03",
+  "published": "2026-12-03",
   "v": 2
  },
  "guide/birth/cord-blood.html": {
@@ -54,14 +66,14 @@
   "v": 2
  },
  "guide/birth/hospital-bag.html": {
-  "hash": "7854d5c57282d49ac201dec54883fed0e052b7213fda424f136d4023159c1c69",
-  "modified": "2026-07-27",
+  "hash": "7240aa6843c4224ff25a8e47124b1b4a3c5b4600636b9c5665e62661a1d73c40",
+  "modified": "2026-12-03",
   "published": "2026-07-27",
   "v": 2
  },
  "guide/birth/index.html": {
-  "hash": "6f9ff8be6e813e36ce9eb523e0651a9200a32444a041a6b50f5158f1d5c4f951",
-  "modified": "2026-11-30",
+  "hash": "693f79e523c27d2c695271d560feef85f780de16c4c2341db47a8f402421c0b2",
+  "modified": "2026-12-03",
   "published": "2026-07-25",
   "v": 2
  },
@@ -105,6 +117,12 @@
   "hash": "f251ffc0582c27a8d2a2c65aa21908d15305676cf4bd26cf4b3a4b008b58f9c0",
   "modified": "2026-11-20",
   "published": "2026-11-20",
+  "v": 2
+ },
+ "guide/birth/stroller-buying.html": {
+  "hash": "d954e85e6f0a6df478daa42304935f0426ed255086a52cb044a5148efb3dd2c6",
+  "modified": "2026-12-03",
+  "published": "2026-12-03",
   "v": 2
  },
  "guide/birth/term-tests.html": {
@@ -426,7 +444,7 @@
   "v": 2
  },
  "guide/index.html": {
-  "hash": "d5d03ee039d1e6018994d7ebf7fd7789baffe3ceb53485310c02cf04bc40b778",
+  "hash": "f12c9d51abd51aedd19022638fc5ebd8537456f6a7358c410e03e8774baedcd3",
   "modified": "2026-12-03",
   "published": "2026-07-25",
   "v": 2

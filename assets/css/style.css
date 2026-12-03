@@ -799,6 +799,10 @@ a.chip:hover { background: var(--rose-100); color: var(--rose-600); border-color
   font-size: 1.02rem; font-weight: 800; color: var(--rose-600); letter-spacing: -.02em;
 }
 .reco__price[hidden] { display: none; }
+.reco__note { display: inline-block; margin-top: 8px; font-size: .82rem; font-weight: 700; color: var(--text-muted); }
+.pick { margin: 48px 0 8px; }
+.pick h2 { font-size: 1.5rem; margin-bottom: 12px; }
+.pick > p { color: var(--text-muted); margin-bottom: 20px; }
 .reco__label {
   display: inline-block; font-size: .68rem; font-weight: 800; letter-spacing: .09em;
   text-transform: uppercase; color: var(--rose-600);

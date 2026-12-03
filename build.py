@@ -313,6 +313,84 @@ COUPANG_PRODUCTS = {
                  "img":  "https://ads-partners.coupang.com/image1/7Vhp7g2utgtYgJK07awiIy6Ec1bBdqQ2_7mFLuLMbwiP32bTIU7eVKbjtbbG8duDuGTyGUE1QT0GgxXWoFPabtEDPa7RBgUrbuMd4-t28M0dr8QVGBLPhIYy8ddunfcYKDpWGqHFHuSJNggXsx2Xv2NzE1t6NBIBr_jfvbUvNTa3PUV2qFlmf4QmIEoPVGSyExrMYCPi82qTUNNLewjVaBlaFjC27Pqc7Cj36-JeKbZjRNShOx0oZjPnvjMYDyKSUpYSn_3jECTDa9pC2vlpNvnW-0c5XFCmck5o5ZHqqZgQA6nmJS3LdW3mRjFQkT6VnMsAM4OCXrbqXyKiFiNqSMWQosliM8i7PKBFriKKb1gb3tpYRaaowFDOwjbPcb88ywQCteoaVo9r7g8NAbj-dsOVao4WAK0IywDsAJUORomZrttfwT9atIZUOSjnVBqcAnh8gN3u35iM9qI6AEQS4esLyTRwny89CCj7y-G-UJuUylwWCTp2z88OpKNUbgt4H15hGrPzRZ4pMZgA4-NYsXrSJfqN-FhzdYs5MeJ-8cXtRq4-",
                  "link": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&pageKey=9788619587&itemId=29307387059&vendorItemId=96222675564&traceid=V0-153-e0c423a6b608204d&requestid=20261130232905493051773288&token=31850C%7CMIXED&pt=0&slot=2",
                  "why":  "배가 불러도 편하게 입는 임산부 기모 타이즈"},
+
+    # ---- 2026-12-03 추가: 구매 가이드 3편(젖병 소독기·카시트·유모차) 15종 ----
+    # 쿠팡 파트너스 Open API 로 조회한 실제 로켓배송 상품. 가격은 조회 시점 값이라 카드에 고정 표기하지 않는다.
+    "steril_steam": {"name": "리빙웰 베이비스타 4in1 스팀 살균 건조 젖병소독기, 스테인레스, 열탕, 보틀워머, BS610A, 화이트",
+                 "rocket": True, "note_price": "가격·재고는 쿠팡에서 확인하세요",
+                 "img":  "https://ads-partners.coupang.com/image1/hAfOTy-n8YEmDzsyhJBkPQdWqWI8HOMeIQ-JHhhPE4xDBItAvGXg1pIReqPldnNAOu4Did7v5ExOVby21gNgVAm70ivJ9FQyecB1rr0XBe-uYRKy7xXa4ZMGxTiKEUVk5XeeYvliLju2VZz5-wBsDdactu-TR4SkO88eLxhRTiDPgWOr8KE5tO4CHlQeoyyNsuJWVPghc9chrax8eRQamJ8kL2XBsD8fOmMqjIEKwrSdTSmbjGpQznto8FwWT4vQ3_iMBffRttFhH5UE4bEhrr7HsEp1IAnsw7eFTyyTs7h2S59uHMIZR1PkyrWBxdYBUaYQM54Fhulo8cBgXphslyix_fpJGJXGRvt1YI6l74aRi_80UCzJk7gDhruYqg0YNOIKyQJFohLir5SlY3wmHfuTJ7MJ-E_qmtbpV4-nGtjfhAW_GO0c6LPeP_GEqJ0qyz4l147eS-bwsF9hEVLFIcKdm2C5IxFVEh3EIZAYV8vYBoHM8YkUlz7tqhThBGR_UXhqmzBzslSeqOzZr3s6JWqW7iVW-Q==",
+                 "link": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&pageKey=7823718538&itemId=21258115323&vendorItemId=89115401251&traceid=V0-153-e557e799e72822cf&clickBeacon=86f108c0-ef0e-11f1-8444-037be32af8ac%7E3&requestid=20261203204149714093985958&token=31850C%7CMIXED&pt=1&slot=1",
+                 "why":  "스팀 살균·건조·보틀워머를 한 기기에 담은 일체형"},
+    "steril_philips": {"name": "필립스아벤트 3 in 1 스팀 건조 일체형 젖병소독기 SCF293/00",
+                 "rocket": True, "note_price": "가격·재고는 쿠팡에서 확인하세요",
+                 "img":  "https://ads-partners.coupang.com/image1/uGx3EbXXgMgDx3wUuDedxHFdqRV57C_TmbP6DROa5Ar2Ix3kCmNJ8eCkftS4t-N_Lvsv7JU3OyUQ5iKe-ejBU09g-M3CoqHC0fidiEV7VgipbSLtYCyiiLlWaCnvB610MennKwgYIylse5zX2NileXBKRXmHWhZfWOWdcqc697BdTjB7JAgF1kcuAhEi98EiFGADO1Q3QgA1DQR9UFajb8n4Pej9JCUbSrXVncl9oSWZFsNkGqtnhwn_5JN2E7Wa1MwxAc-wJDKeKJjHmOQXnmHMH_TaZ0ylYQ1JTxbPRYYYXovif550NzoJ1Z3Z8yP9k1NM1eoFeJP4ijhFF1arApZTzKa_i35YhPMH4ukZgwOArZhJQg_sB2JQJDMOAeFsMv1LQpSXMpM-kwYttuByuWBPeuRjp9uRE99seBGXRHOXPvn7B3VciCXgM00lUl4Jv8unVQF0YzBCm1Er0_kWZ9vKSJHqI6lqOBwVpOgoKodRrzKmo9KvRWMfATWt1RUdU4sqYT_f_FrivO5fZBqda3r-",
+                 "link": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&pageKey=4933219163&itemId=6486038342&vendorItemId=73780299406&traceid=V0-153-a79ffcf58180db5d&requestid=20261203204149714093985958&token=31850C%7CMIXED&pt=0&slot=5",
+                 "why":  "스팀 살균과 건조를 한 번에 하는 일체형"},
+    "steril_hanil": {"name": "한일전기 젖병 아기식기 장난감 자외선 UV살균 소독기, 퓨어화이트, HBS-0310",
+                 "rocket": True, "note_price": "가격·재고는 쿠팡에서 확인하세요",
+                 "img":  "https://ads-partners.coupang.com/image1/4Hx9SeyHSWgxRt7O4Pgf9_9g86gBbmdhvDkdWBAynJpwP5tC3p5_V-7Gn1hrnsnY4E-0x6VWLujuIEH7_ered2cxwBgrW4s2ZRe3i_MqzdkzXVYNP4d6NgmMPitc_l3PT0Oxa1OPRUwvxPeaxH6GsDf39ZjUeGYlENwBT-vakgAveyT8itZ8F7S2Np85mH_doVfkOuSDADCWrwInPrekRjkluVKfcW3PgfCeYKpYVB7kUCopyfzejmhggnhBlvHwuCWGczDbah_yLEmq2jhQeY_DQUU8eow08lOAqlzQ4tuehfFBz9qIXBYLfHndoV0Zf62Pao6KwI-yCI_LTj2gp-x_aTASKU_zhUeaH7E7tS4YeA-C9tjn-JAP3Jz7ZRmlwZIQXYb0Ndu0pmHelUcYDxhLoBVIsznGg4N4ltuQX9npkk9j86CgMZXId3vOuupVmbfLkSRdMA5FbpNzaFaBTPTlLJyXI4H-KhfghtkoMd_jmOMpm8WWkCjfdB1mHMdXNfkwm8z3Xg==",
+                 "link": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&pageKey=9804408790&itemId=29359805046&vendorItemId=96272528118&traceid=V0-153-77b34bd746406bc7&clickBeacon=9e7319c0-ef0e-11f1-88fd-23103ac9492c%7E3&requestid=20261203204229133084391571&token=31850C%7CMIXED&pt=1&slot=2",
+                 "why":  "UV로 젖병·식기·장난감까지 넓게 살균"},
+    "steril_yupang": {"name": "유팡 시그니처2 플러스 젖병 소독기 UP920A",
+                 "rocket": True, "note_price": "가격·재고는 쿠팡에서 확인하세요",
+                 "img":  "https://ads-partners.coupang.com/image1/KHpNi9jubK0tZF48KMXmwLHWayaxQ-MWc3eNyKKLL4yUbTmmRqh7BdN4mwIb0RsRa4UDXHCpBKySXRKGRebxb-c3qtmrHXSqFht4P__UrVYkEkKxXgqBYca1ExsRkTZuSer7Y_saXy4CLtPMoNPYKRadr6YOgHSJgPhh0MT73FE-c4JnPhQKxn26aqaUuRb92OvNUhDL72Wa6eFG32puh_YyqKWlQH6ssuubv1Yotc5BX7MkbcQxfzYor2GfidNG2n9Xy19lVjUDtRyEo7tzems_lqhs7D5R38r_CpYmmsk2fgzPRw3nSCJe6CA3ZHVhIAIuDvftfAFL2AAy5tGeMmBp1YDsyZqO5FlUX10RmlfMgsSlw6PzFF_hZk_HtQwGGVpK1tqRemv2x5Vx7is8HQbB_ZoKGTypkwIb0fy5ME7pzCb8kH1e4ZIKfLGEsAKxnSG9FUCZt08SwBHGVP22jLu0AG4jmer7Fi8Nx6XAPtQuma_6QQSVtHnMDe4WLFdP7W-eA_uIFOCnpdJfSLV5XAo=",
+                 "link": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&pageKey=8438035154&itemId=24425263488&vendorItemId=94963937041&traceid=V0-153-8a68a6a14c7df285&requestid=20261203204229133084391571&token=31850C%7CMIXED&pt=0&slot=9",
+                 "why":  "UV 살균기로 널리 알려진 국내 브랜드 상위 모델"},
+    "bottle_rack": {"name": "마더케이 젖병 건조대",
+                 "rocket": True, "note_price": "가격·재고는 쿠팡에서 확인하세요",
+                 "img":  "https://ads-partners.coupang.com/image1/P5b77lSZUXFfTYCAPy9OQ4Bg3EWkJT8atx-QvmrtYuQ0fZR3U-fveh_iN4cmlZnnLKBA-25qGy_qp8uYWMt-hzR4FBF3qt-qGGJnOLF0lFQcNT9snvPXUbre3E-T6SlTaT5Mh-D505LzrpNaZEiFiTDRaxV9LbgySE-czWMLr2pu9n-gybXnc80m6kCuwvu-TWF_SEB05UyK6nMIkvi0gdAJAvQNwLtGAzNYmVS6DqesHX-pBHLVsu24LfFbs8jmrV9VbypopyPt5ceYUfnHkbQ5WMwuBsUAZ9EEhDI7e_ALA_GOKgPbxgXfNyERS2SYS570uakjw4FJI98ugoDWOMgq-73VfprVIRD8Bns48hv_8ftNZSV2t7AKD-FjSFlZK69Ho9r4sk_JK9K02PzgGE75gfBseMCpjwMgPocqf4-NS65PukIow0bA-D7NvuqWE-fdhpxQLQw5IlM9qEy38CDv-abbxZfb6iU_njkxbjX5VaIZFxUa_0qxkPe9S7fb3ve1MYQSampyPmPC0iKWa21lqQ==",
+                 "link": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&pageKey=8590023259&itemId=24191003575&vendorItemId=91208745173&traceid=V0-153-d44275a7e8134adb&requestid=20261203204229133084391571&token=31850C%7CMIXED&pt=0&slot=6",
+                 "why":  "소독한 젖병을 자연 건조하는 기본형 거치대"},
+    "car_infant": {"name": "에어보스 신생아 다기능 인펜트 바구니 카시트 일체형",
+                 "rocket": True, "note_price": "가격·재고는 쿠팡에서 확인하세요",
+                 "img":  "https://ads-partners.coupang.com/image1/9ovBrkQE9Szd9hLH9lXkEUJXFI1TfxZ2TtHyDnjd9vV7IeVpshSvhFH0pEJXUvc2FNqj2bsH2hSSA-Ep-8KwdU_avNG8jTLDP5eWh8wtFyRQyzd0AfeW-HEnhjrSOpazpVGhJHAEouo2pSs-oIzG7R6Ftdp2ssScBE1BIn70f3fSITkA8PrJcMXzRj0jZVMiJtE9ONpmTS_w1M85aOLE1aj-xGq56uQ0G6IZUifChfyx0wvE_9GGsHjWvOQ00v6OVg3G-OwnwCS0tgKhusIFAxwUwgpkX6PXcp3NFbb9jtGntlevTdVrAwgNhonhypr0pa0JPVXoyKeiSBcoa5qFiyIOn__HlhBl4qwPVoTVuUrGlVy8PxDPCWVgA-wlqYdkwe2PaCTj5KQ2ZCaMOlPiaJjeF0Us03qk42bO5RnagEHdjs3OvDmLPe8rs8hv_wI4x4AoVpAnXKX7vkNh8BqVME0OlbqmeNVxCc-KaeJbt1td_LKGjB-msN6YLwMzo3jglC2jyKbMcHworan8_fnr8pRqmjY5HOnh4fmrd23imGU=",
+                 "link": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&pageKey=2286701976&itemId=3930569501&vendorItemId=71915055366&traceid=V0-153-3d119ed85c536d7e&requestid=20261203204158329324939237&token=31850C%7CMIXED&pt=0&slot=6",
+                 "why":  "바구니형으로 신생아기부터 쓰는 보급형"},
+    "car_swivel": {"name": "에어보스 스위벨 카시트 회전형",
+                 "rocket": True, "note_price": "가격·재고는 쿠팡에서 확인하세요",
+                 "img":  "https://ads-partners.coupang.com/image1/c_G2a6l5c5Qljb1Jc9N3rYx_43wMyuMnHxCioAfPx3uIvxcKScSnZBc07VVSf5DLXrCmm4qv0kPrZ_oVFgZ5waxARN66DlEKBe48-UMONsVdjw107qcyR66UbXyTntj8dx2MmQVNDNks3YQLNI-Wt2K8W6EYFbhC5BhoEFQ8OrGbE2oAckdGlTUNgVU3YVW6ImV6nb3N4CeUSG4rZ5YNLHhcWvscMLOGj93I9GtY0EQNjJ93TmvQsRFnhrateNIuZsvSZlFMRy9c_XI5rI_7QdlCP-_2aqz8zYyHz8jPQTvp0THgW0qu_9MksLTuRoa1DYLk5nFD-ycatVaIgbmcgTg34tJaRTF8AD55ySL2vFMgKSn94j-53ZQTZHeZfXAceTeTVOMJbB71H_DXR0ChPOrcZdlj57q7d-LGMenOZbY0mTPdh559crquitpYuVNkVMr6Wmcl9y8qNMM44CMLDGCmom_gZifhfm-Zoj-IALUVRG1FiF_hdyC7oj7UHDfhN8613y8TjyORCuFQnNjCVO3CFg==",
+                 "link": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&pageKey=7783956043&itemId=27537839204&vendorItemId=94502319400&traceid=V0-153-d17d87df63da4408&requestid=20261203204158329324939237&token=31850C%7CMIXED&pt=0&slot=7",
+                 "why":  "회전형 가운데 보급 가격대"},
+    "car_todbi": {"name": "토드비 리보 360 회전형 카시트 ISOFIX",
+                 "rocket": True, "note_price": "가격·재고는 쿠팡에서 확인하세요",
+                 "img":  "https://ads-partners.coupang.com/image1/c_C3Bh1-mXIa1rqBc38VJdCubsbNGZOsO5PqREOhsLjSxJa3deWSOIH7hl5sbLdB6m7lO3BJsPXdSn6ySjeXuRZgTsydCgTPQ3ChRcnSvbafsWqqbahfN6CyWmvsYmJ-qfKeWvc1n8OyUID7l8xUQjjZyscgZlQsHQ8MrPgaDo8ajNGNFWt1EJj8lGL0N_z7ASoRuc6trUzNK-kcHJeXqbMqck_hVOsjHiUSZr4oTUQgMt0U4PVToVGIZwQ1jgiWx1MZZRovGBXYl9UcKmMU-E24gBzt1TmYY0-6rj9APtkOcHzrQQJCShZ8RSJ5_Gkdq1qTHDod8g6p5RXG5ie-H6XymzShiUyCbzh9gxZyb6AXLtaXOHgjaouOgVUwhV5kCimTEy-JCnfg45NfwMY3f9rrUSCQX75SSAJnFoftHx-mDTRCIZRtY1uksIrPjY80_pPNCvdkUR36Uz-j-d-t1Zphi66pS7Pif_fyZKqZ73z8hL5-icj48OECW8eXxbMRQbyXF0IohcoKhNUnpT5o2gd58w==",
+                 "link": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&pageKey=6632659920&itemId=15127933632&vendorItemId=84919239036&traceid=V0-153-cc0d300b5ae8bd67&requestid=20261203204159724212438442&token=31850C%7CMIXED&pt=0&slot=5",
+                 "why":  "ISOFIX 회전형 중간 가격대"},
+    "car_joie": {"name": "조이 스테디 알129 신생아 컨버터블 카시트 분리형",
+                 "rocket": True, "note_price": "가격·재고는 쿠팡에서 확인하세요",
+                 "img":  "https://ads-partners.coupang.com/image1/tH0WYNXnnsS8rLwmtFiaQKw_iGuY_lvn7zFl81R43LetLKTHSHX1tMWydZObulUStcRAUWdVctRI2Lpub8rcAoP8IRdfbgk1BO1o2gHUnqKYFwf0y9-WVIdejonEprJV3yyt7-z7_9LvjXKPeT9LdelY6MP6V_L2iGxPxV4WRWsi1a9xL2Sh4FMcRGHqpFjz-sI9FaZ1qijuRDzZi1fWYekpvioX0KFMybGNcGVJNJ5vrvCKlMRV-XPVXzMXWwVTCoUK1e8CaKcPRTy3YFOgaI2sr9IFDV0KQeG6hO5VC0YZPGVz9H5FhW5TqGRcQPKgO0-nqqEY-mV9Vmud1lisoYGUR7T583wOl1zgW9Bj9DcJdK4zr5mARUJY-R7jV7MCXDnkDSpr_y401Gd_fQrHhYqNCh6-MjIr6xcKbLRx7OLLoFX49i26_ei1zTMYAbXVtCHvikmJ866qMrDHynBhRzLFHdgRE68w9s4Zdu2IyBnDqbrcCipYfnLKZSPiN411-J10kMtjXzxRON1D_-SrxcCOBg==",
+                 "link": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&pageKey=9050115706&itemId=26561365459&vendorItemId=93535056636&traceid=V0-153-bec5c961a14b431b&requestid=20261203204159724212438442&token=31850C%7CMIXED&pt=0&slot=10",
+                 "why":  "신생아부터 겸용하는 컨버터블, 분리형"},
+    "car_soonsung": {"name": "순성 아크 올인원 아이사이즈 회전형 카시트 ISOFIX+선쉐이드",
+                 "rocket": True, "note_price": "가격·재고는 쿠팡에서 확인하세요",
+                 "img":  "https://ads-partners.coupang.com/image1/F_vhVpM3AXufxxroF0zNhVLGF3LEpM3kxxKzWnh0Wr5EFuD2sjnOyeJ3Tjx0p5YUwpCE375Irz-dB0ue61lgxYTwOle-HIhlyiPnn7qMiL2nMxCBJrnAJ4ZlsjXNQcULndRxX1dY5IUfX1wq2epLiW802Swzhe56r6_LX7NjSg0MKHKwrh0C31cFF6KoxvRxacVZ8u_Qptu0NfvmjUEkmxBMzQ_6W3n4rV51I4KZsOItQWV062cnVGuVZ58sc0I4x5pAcz-lnqXv-SGks2GeGyquHQ4kgH9UtM5Ocq0NA-vl5ZFRsNdZoJZWksZ58Qb3viSNT66Y9WwwvLJ9dGY93tlA9dIAXYHLb_WTwVqy3XBB2RdooBBpe-banVxWU0TLRuXofXfmZTydZE6_9VCWHI7kc1-1SzDSUeSy5S_UA5vo19D9b_lJ5n4AH72IisYu-biG3kmwc1PVIp4dgX3muK6IN6qIAWo0tky41Zpt5tXbzJbgwquFsfGYyf_BsuQcLr2n8Q4eYdeH3P8w1kXR3YI=",
+                 "link": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&pageKey=9432779565&itemId=28047466853&vendorItemId=95004336908&traceid=V0-153-651a362f7bf1de94&requestid=20261203204158329324939237&token=31850C%7CMIXED&pt=0&slot=9",
+                 "why":  "i-Size·ISOFIX 회전형 상위 모델"},
+    "st_airboss": {"name": "에어보스 하이퍼 프리미엄 양대면유모차",
+                 "rocket": True, "note_price": "가격·재고는 쿠팡에서 확인하세요",
+                 "img":  "https://ads-partners.coupang.com/image1/9SYseWe4rtIuxq9m9QbUCH_DPNxYNprUIrCB3ACv74XaQ0-xc_6EIjNLbucIc60b39MnPy-KYW1HyWy7g2SfEvkYS8G-IPBP9-vAIkaSZZw8JG_fBlj35I0ANVkpapufaeCYiRt4nw0v9XB6DweyKZ47IF49yMAlbhuTC2AHcxW8XTOXQG55QZORUrCY9w0H414IMb9Tdyh7CKYlFfaFT8vW0RXu9jUxdqS-JhVyBut7eZn_d6-0ymRLhY8a3xWihJdPLelrRdB2nNgAvvAZSci6u79I_NmTxVjh4lNN3B2W_duYbO7-5QS9rhRRbv3PnlajgTF8hC6BoTHjfdO4HC0prE02wbg5fMo9aDWTCJCS_-tdI1IwP3sx_8EG51sZcpqlSCXNaz2l7Q05ZyjY2asvLJsI89x5qktmXKDNRFqQZENG71TKWU8N_fMRuM4Y0JvU3CjDKkRUOLdMBMABMTzHddlxjoOEkONo9YnIhT24Kf0qL0C_NGp1biNipW0vqYs1P1tinS4YgMcE5udYgIg=",
+                 "link": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&pageKey=8803331630&itemId=25636246819&vendorItemId=92707722901&traceid=V0-153-e8c9a4978f6bb349&requestid=20261203204201104265088790&token=31850C%7CMIXED&pt=0&slot=7",
+                 "why":  "양대면 절충형 가운데 보급 가격대"},
+    "st_rian_nest": {"name": "리안 네스트 절충형 유모차",
+                 "rocket": True, "note_price": "가격·재고는 쿠팡에서 확인하세요",
+                 "img":  "https://ads-partners.coupang.com/image1/knOETS9vpBNdeNPukgK7Avx2cleuwtHkm7fGr3fcGh5iBDer_WGL-XExR95VAQUk1p4WGjrGeR5TuD1PE2W51E2gPaujZIdf_h9VulC_A77wdhp2EipBRXQNGRhcifEhDm28rMLMT-ZvM_TgjWru44ctv_TLXkmOAEOVv7HHyX3E82tNIU1QJGRBPxk9dwaoUTxT9g_imevIB9o6gK19ZwdZC3u2iKxJdL3oBQ29dVitiks9J5PUXB9HEepl0uzNHIMxrSc7ToyjNzA5SD_c0TfRJAJzS38DsjhdhNzkksMVfbPvfO_ga29X5tWf5nv9Esjs25axkI4eeIXYH3iLYDGAoWTTl8fNbL2BKP9ts2vXSLkYXOXCuON8xfimtyHADB2cdPc9hHGW_b1NlfqdV1aataTzm23Dx287QiZSwywlG2VpeGlvFb4gKdWatIdZHxlpkOezswthFUW5rG-9mOQSGy3xl5b2ROwzUasWsAEVd3mwFXYdIX8r7YXHiMmLsaA8ASpVOtXkRdX__dfa3tZvHg==",
+                 "link": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&pageKey=8485434081&itemId=24558363001&vendorItemId=91570624633&traceid=V0-153-50b85071b8ed3f1f&requestid=20261203204201104265088790&token=31850C%7CMIXED&pt=0&slot=9",
+                 "why":  "절충형 중간 가격대"},
+    "st_rian_solo": {"name": "리안 유아용 솔로 2025 절충형 유모차",
+                 "rocket": True, "note_price": "가격·재고는 쿠팡에서 확인하세요",
+                 "img":  "https://ads-partners.coupang.com/image1/ptkKrDI5nLfgri93pmVl7LDotk6Fjd-gL6YQdqgjWmKrEbRMYp8y2OP_3TDSTHYS9WBwOZ10CRbwUwYgWgQ3qty6RXK2wmeRqshTskRexONcbAJ1dXXDzOTDZ7Sf3IJyL2v9szCfBnvIIbUGZqc8IHynRUN3GJ4-euap2LbWcQlbLtyAsaGtpQLOgKMky5p1BHgRLzP_QlT9_1eGsFtx3pzi6wtvGbgG3gl0kj5zGpeqc96QRR13zNNrCPCEbZQAFmIxycrLdeElD8iDrB-iAngHh4chGoukMzJnDPYj58p9sfK5ubBkyjHmrRtaIy0114Vf00ASDR2IMGeZgZHKYH4u04daosLvgOusTZsV8bEDHzXrjJxWwU7r0jArrjvGmId5j-JCI6Y02IdQrDFQ8Ed9w6Q9u6SxENRv3N-7QDa9QxnLCkI9_sT23WmCdPVpRiZL8QsYUvUyKXMcrqst_DDIAO7SKV-xpqs6TsYkfRTFWIOhXCK2zpEwsUpC-jKmRVlFnQ3JNAhk8zWdDhyQly14ug==",
+                 "link": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&pageKey=8665909787&itemId=25152329620&vendorItemId=92150705449&traceid=V0-153-6089d62baed16489&requestid=20261203204201104265088790&token=31850C%7CMIXED&pt=0&slot=8",
+                 "why":  "절충형 상위 모델"},
+    "st_joiero": {"name": "조이로 JR2 휴대용 초경량 기내반입 여행용 접이식 유모차",
+                 "rocket": True, "note_price": "가격·재고는 쿠팡에서 확인하세요",
+                 "img":  "https://ads-partners.coupang.com/image1/QFarKrbPK-OxBWB7QNcv_n_ZJAq8sAGxqbhE13B6-hYznHdwt9y9o9P9r5N8AHxTFD25vzvvd0baQ1Z_-QG5CLtaYno6g7aleRyMQEHXRtyTHXn5V3Ad562MJkmoE_tfktgOXTSK9QUTgvh-8J2aXvY3PSFji_iNBZC521u5RNfQOiIhEiq3j85RBA2aYHNHeyKdZ3R6onJfItcAc_CYrEmGJPhjnGUepuR7wCzzlRie3b7NcSU6fO0p7GDvj264MUXOItKvmwvuWrqOXC3lgfqKvILkcRUVqwVT7YzIyjAf2qYxahWaL_TG6fdavdS8yjUYt3vMo8VG7XvDxUlStVTUIRw7IBF7DMj22FFE5n8PdfSZXm7TaSy8vzXCKnvpQotBGiK-W6d2pktZcnOp-xc-YjzOzWctQJ9hQ4BNWtmqMIdxcGfoUanPZxv4GAimoXrmvbUZkbP_i--3mUmMwkoWFWmT61DJtHw41NF1yXo1PTRGA5MU-ehk-i-Oh0xo10TAKQkVpupwAEPrN0AmYA==",
+                 "link": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&pageKey=9269557342&itemId=26573064346&vendorItemId=95182487410&traceid=V0-153-a233fc2d234b8194&requestid=20261203204202493212439232&token=31850C%7CMIXED&pt=0&slot=7",
+                 "why":  "기내 반입을 염두에 둔 초경량 여행용"},
+    "st_nuna": {"name": "뉴나 믹스 넥스트 디럭스 유모차",
+                 "rocket": True, "note_price": "가격·재고는 쿠팡에서 확인하세요",
+                 "img":  "https://ads-partners.coupang.com/image1/LSQ7YcChu8D1FzTfLQCSLsWzhrSihEmJkOghtYJAXeg9KbeFkh_A7TBwSrPIsajDQPghEc8SX-esJW4tIYj-cpWW4Dbg9HUDE-t2rH7USm1J1b0F5ux3K-HfTPHDC97rgDBsdeT3Jqe14GiuM8ecam8nUjtQuJm1cuy-iXxJM1mqR_GJB-CfgydovgQx18h8ks6bJMqhwz6f3muWiH9JmV59GepuL2oyjKqIB-ZLS5mpuw-HqsxpjFdANdDRinF_O1jMOTpG9_rCe7dG68kYM2ZQCGjrZHmqTP8sPIOKEXocKyI4IP9VyHRi0EzDFb_urIl5W6AZz1rpNozG6YHQcnER_7wClQr55fzguQiIul9LeTpFvOCjjjRL2OXvOZYJLoL0JsZqK7aA1qD6Kwc6oaKHnJK7UmwZP3cg5o1hDPK3q02BtygnoffPQ-Zz7NOhGEwN4h3JMxm-eIwJuNlVQVb8pCH-joPbCJsb_zt_bDBfOG56xcNsas-NWs7skVy3AHtw-mt7KmVdEzSi57Hy9-3T",
+                 "link": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&pageKey=8668999681&itemId=22946438358&vendorItemId=89980748615&traceid=V0-153-9de6c24286c33648&requestid=20261203204233475093987646&token=31850C%7CMIXED&pt=0&slot=10",
+                 "why":  "디럭스(고급형) 대표 모델"},
 }
 
 # 페이지별 상품 매칭 (정확히 일치하는 경로를 먼저 본다)
@@ -337,6 +415,10 @@ COUPANG_EXACT = {
     # 2026-11-30: 중기·막달 보온이 필요한 페이지에는 임부 기모 타이즈
     "symptoms/second-trimester.html":      "tights",
     "symptoms/third-trimester.html":       "tights",
+    # 2026-12-03: 구매 가이드 3편 — 글 주제와 같은 상품이 본문 아래 추천 박스에도 뜨게
+    "guide/birth/bottle-sterilizer.html":  "steril_steam",
+    "guide/birth/car-seat-newborn.html":   "car_swivel",
+    "guide/birth/stroller-buying.html":    "st_rian_nest",
 }
 
 COUPANG_MATCH = [
@@ -481,7 +563,7 @@ def coupang_inline(page_path):
   <div class="reco__body">
     <span class="reco__label">추천 상품</span>
     <b data-coupang-name>{name}</b>
-    <span class="reco__price" data-coupang-price>{price}</span>
+    {price_line}
     <p data-coupang-why>{why}</p>
     <a class="btn btn--ghost btn--sm" data-coupang-link href="{link}" target="_blank" rel="nofollow sponsored noopener">
       쿠팡에서 보기</a>
@@ -489,7 +571,9 @@ def coupang_inline(page_path):
   </div>
 </aside>
 """.format(media=coupang_media(p), name=esc_attr(p["name"]), why=esc_attr(p["why"]),
-           link=p["link"], disc=COUPANG_DISCLOSURE, price=won(p.get("price")))
+           link=p["link"], disc=COUPANG_DISCLOSURE,
+           price_line=('<span class="reco__price" data-coupang-price>%s</span>' % won(p["price"]))
+           if p.get("price") else '<span class="reco__note">가격·재고는 쿠팡에서 확인하세요</span>')
 
 
 # ---------------------------------------------------------------- 상품 카드 그리드
@@ -531,6 +615,30 @@ PRODUCT_HUBS = [
      "회음부 관리와 수유 첫 주에 바로 쓰게 되는 네 가지입니다. 모두 로켓배송 상품이고, 가격은 조회 시점 기준입니다."),
 ]
 
+
+def pick_grid(keys, title, lead=""):
+    """본문 안에 넣는 상품 카드 그리드 — 가격을 고정하지 않고 로켓배송 여부만 표기한다."""
+    cards = []
+    for k in keys:
+        p = COUPANG_PRODUCTS[k]
+        badge = '<span class="pcard__badge">로켓배송</span>' if p.get("rocket") else ""
+        cards.append(
+            '<a class="pcard" href="%s" target="_blank" rel="nofollow sponsored noopener">'
+            '<span class="pcard__img"><img src="%s" alt="%s" loading="lazy" width="240" height="240"></span>'
+            '<span class="pcard__body">%s<b class="pcard__name">%s</b>'
+            '<span class="pcard__why">%s</span>'
+            '<span class="pcard__cta">쿠팡에서 보기%s</span></span></a>'
+            % (p["link"], p["img"], esc_attr(p["name"]), badge,
+               esc_attr(p["name"]), p["why"], I["arrow"]))
+    note = "로켓배송 · 가격·재고는 쿠팡에서 확인하세요. 상품명·구성은 판매 페이지 기준입니다."
+    return """
+<div class="pick">
+  <h2>%s</h2>
+  %s
+  <div class="pgrid">%s</div>
+  <p class="pdisc">%s %s</p>
+</div>
+""" % (title, ("<p>%s</p>" % lead) if lead else "", "".join(cards), note, COUPANG_DISCLOSURE)
 
 def apply_product_hubs(pages):
     """허브 페이지 본문 끝에 상품 카드 그리드를 붙인다."""
