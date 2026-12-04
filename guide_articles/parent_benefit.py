@@ -7,9 +7,9 @@ DESC     = "부모급여는 만 2세 미만 아이에게 0세 월 100만 원, 1�
 KEYWORDS = "부모급여,부모급여 신청,부모급여 금액,부모급여 소급,아동수당 차이,복지로,정부24,어린이집 보육료"
 READING  = "7"
 RELATED  = [
-    ("출생신고 순서와 기한", "신청을 함께 하는 방법", "guide/postpartum/birth-registration"),
-    ("출산휴가 급여 신청", "회사 휴가 급여는 따로", "guide/birth/maternity-leave-pay"),
-    ("산후도우미 정부지원", "소득 기준이 있는 지원", "guide/postpartum/postpartum-helper-support"),
+    ("출생신고 순서와 기한", "신청을 함께 하는 방법", "guide/postpartum/birth-registration.html"),
+    ("출산휴가 급여 신청", "회사 휴가 급여는 따로", "guide/birth/maternity-leave-pay.html"),
+    ("산후도우미 정부지원", "소득 기준이 있는 지원", "guide/postpartum/postpartum-helper-support.html"),
 ]
 
 
