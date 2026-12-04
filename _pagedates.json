@@ -288,8 +288,8 @@
   "v": 2
  },
  "guide/health/index.html": {
-  "hash": "56785dacb36d01ed88bf28e3828253752060661487eb3c30acc6714dcceec030",
-  "modified": "2026-12-03",
+  "hash": "97f03cb20a80b8f36657cc1d3e4b503010237a11e70ad5444f1be3cefc5ce714",
+  "modified": "2026-12-04",
   "published": "2026-07-25",
   "v": 2
  },
@@ -444,8 +444,8 @@
   "v": 2
  },
  "guide/index.html": {
-  "hash": "f12c9d51abd51aedd19022638fc5ebd8537456f6a7358c410e03e8774baedcd3",
-  "modified": "2026-12-03",
+  "hash": "4c40894f4c1a35fcc61fa8511b7ebed74769e52221d6e088ad0734fa23495a21",
+  "modified": "2026-12-04",
   "published": "2026-07-25",
   "v": 2
  },
@@ -456,8 +456,8 @@
   "v": 2
  },
  "guide/postpartum/birth-registration.html": {
-  "hash": "b6d557e81a5af64a235ed3afb0014b8b9e9b5c0ee88298c401d490cdfa1a544e",
-  "modified": "2026-12-02",
+  "hash": "281bc96efdbe802e58b672eec7c615e8ca334c41c30be2486634676db941c94d",
+  "modified": "2026-12-04",
   "published": "2026-12-02",
   "v": 2
  },
@@ -504,8 +504,8 @@
   "v": 2
  },
  "guide/postpartum/index.html": {
-  "hash": "01690c236fa97e74416225b399dfc4b52c77449b8f5767938af9904a9a150145",
-  "modified": "2026-12-02",
+  "hash": "c0e03e52365e33f42912b124b3d6a2e14e8366f7e24ac221adaa0aeaee018994",
+  "modified": "2026-12-04",
   "published": "2026-07-25",
   "v": 2
  },
@@ -531,6 +531,12 @@
   "hash": "0f586d9485d12021925fdc0cc4c2616298d2d8fa560c21dcc0f3971731534ba5",
   "modified": "2026-11-09",
   "published": "2026-11-06",
+  "v": 2
+ },
+ "guide/postpartum/parent-benefit.html": {
+  "hash": "0e0c7f1a6d35193d287fa92e43320145818d4613b09ea4feb1f7d8eb12cdc278",
+  "modified": "2026-12-04",
+  "published": "2026-12-04",
   "v": 2
  },
  "guide/postpartum/perineal-care.html": {
