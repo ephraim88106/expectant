@@ -1,6 +1,6 @@
 {
   "_comment": "매일 21:00(KST) 자동 발행 대기열. status가 pending인 것 중 order가 가장 작은 항목을 발행한다. 발행 후 status를 published로 바꾸고 published_at을 기록할 것.",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "items": [
     {
       "order": 1,
@@ -1001,8 +1001,9 @@
       "category": "postpartum",
       "slug": "newborn-bath",
       "title": "신생아 목욕 방법과 횟수",
-      "keywords": "",
-      "status": "pending"
+      "keywords": "신생아 목욕,신생아 목욕 방법,신생아 목욕 횟수",
+      "status": "published",
+      "published_at": "2026-12-05"
     },
     {
       "order": 109,

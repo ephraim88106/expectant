@@ -444,8 +444,8 @@
   "v": 2
  },
  "guide/index.html": {
-  "hash": "4c40894f4c1a35fcc61fa8511b7ebed74769e52221d6e088ad0734fa23495a21",
-  "modified": "2026-12-04",
+  "hash": "c5015ea52021a188df9459a44c114bf0fe382441bafbaa86f1111c29ef6b11ea",
+  "modified": "2026-12-05",
   "published": "2026-07-25",
   "v": 2
  },
@@ -504,8 +504,8 @@
   "v": 2
  },
  "guide/postpartum/index.html": {
-  "hash": "c0e03e52365e33f42912b124b3d6a2e14e8366f7e24ac221adaa0aeaee018994",
-  "modified": "2026-12-04",
+  "hash": "2b0f6ea2253c2411b8312d3868268db723cfd736285591d62769459696f741e8",
+  "modified": "2026-12-05",
   "published": "2026-07-25",
   "v": 2
  },
@@ -513,6 +513,12 @@
   "hash": "ba388d68427419be6f761f881605ad7dba59d65b29e6ff9ca62e084e3c3248a1",
   "modified": "2026-08-05",
   "published": "2026-08-05",
+  "v": 2
+ },
+ "guide/postpartum/newborn-bath.html": {
+  "hash": "6d9e53d777b8537b3ef4b1a0fc070b81fdafef5ffcaf708efba9a3dcddbaa40f",
+  "modified": "2026-12-05",
+  "published": "2026-12-05",
   "v": 2
  },
  "guide/postpartum/newborn-jaundice.html": {
@@ -534,8 +540,8 @@
   "v": 2
  },
  "guide/postpartum/parent-benefit.html": {
-  "hash": "d86aee1c37f99d2cd34cf0d9b11ae88bb779db3c17378726086b4c6a67eb2739",
-  "modified": "2026-12-04",
+  "hash": "d818be1b8914042dbed920a5015d7c520864b7b8e1f5daa30d78aa73fff51d2c",
+  "modified": "2026-12-05",
   "published": "2026-12-04",
   "v": 2
  },
