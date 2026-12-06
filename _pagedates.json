@@ -444,8 +444,8 @@
   "v": 2
  },
  "guide/index.html": {
-  "hash": "c5015ea52021a188df9459a44c114bf0fe382441bafbaa86f1111c29ef6b11ea",
-  "modified": "2026-12-05",
+  "hash": "8e358f32ff383061c8d01978430ef991054cf2662c25bdffeec6cef294936d22",
+  "modified": "2026-12-06",
   "published": "2026-07-25",
   "v": 2
  },
@@ -504,8 +504,8 @@
   "v": 2
  },
  "guide/postpartum/index.html": {
-  "hash": "2b0f6ea2253c2411b8312d3868268db723cfd736285591d62769459696f741e8",
-  "modified": "2026-12-05",
+  "hash": "d08ceb09480af89f0068756c345eafa5d48b148e6801970a3ebbd102d48fa193",
+  "modified": "2026-12-06",
   "published": "2026-07-25",
   "v": 2
  },
@@ -516,9 +516,15 @@
   "v": 2
  },
  "guide/postpartum/newborn-bath.html": {
-  "hash": "6d9e53d777b8537b3ef4b1a0fc070b81fdafef5ffcaf708efba9a3dcddbaa40f",
-  "modified": "2026-12-05",
+  "hash": "a541004ce32b675e06a6fd6f2bd8c61c20c9d37df6ede5c6a0034833415ff2d8",
+  "modified": "2026-12-06",
   "published": "2026-12-05",
+  "v": 2
+ },
+ "guide/postpartum/newborn-feeding-amount.html": {
+  "hash": "983c64f50424653c08f3cac512a6ef3e8508dd26e63628a8c7c77d9d1ec10d22",
+  "modified": "2026-12-06",
+  "published": "2026-12-06",
   "v": 2
  },
  "guide/postpartum/newborn-jaundice.html": {
