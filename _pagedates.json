@@ -444,8 +444,8 @@
   "v": 2
  },
  "guide/index.html": {
-  "hash": "8e358f32ff383061c8d01978430ef991054cf2662c25bdffeec6cef294936d22",
-  "modified": "2026-12-06",
+  "hash": "8c6491219cd2738bacf645713ace74ef377c55130df0b074d90ea536121d0891",
+  "modified": "2026-12-07",
   "published": "2026-07-25",
   "v": 2
  },
@@ -504,9 +504,15 @@
   "v": 2
  },
  "guide/postpartum/index.html": {
-  "hash": "d08ceb09480af89f0068756c345eafa5d48b148e6801970a3ebbd102d48fa193",
-  "modified": "2026-12-06",
+  "hash": "169535fbc5843b1a03bab68f759e3872cdd481237222cb31bfc5ba7b78794978",
+  "modified": "2026-12-07",
   "published": "2026-07-25",
+  "v": 2
+ },
+ "guide/postpartum/infant-colic.html": {
+  "hash": "e1de1ee80ca99d9a3497e0e44b8a1f103011749f98729faefd31ecd7b75accec",
+  "modified": "2026-12-07",
+  "published": "2026-12-07",
   "v": 2
  },
  "guide/postpartum/lochia.html": {
@@ -522,8 +528,8 @@
   "v": 2
  },
  "guide/postpartum/newborn-feeding-amount.html": {
-  "hash": "983c64f50424653c08f3cac512a6ef3e8508dd26e63628a8c7c77d9d1ec10d22",
-  "modified": "2026-12-06",
+  "hash": "dfc922b9f9269407b5424f463e53ee776c6c2c78899a6ea670ff0fecb8a3b64a",
+  "modified": "2026-12-07",
   "published": "2026-12-06",
   "v": 2
  },
