@@ -1,6 +1,6 @@
 {
   "_comment": "매일 21:00(KST) 자동 발행 대기열. status가 pending인 것 중 order가 가장 작은 항목을 발행한다. 발행 후 status를 published로 바꾸고 published_at을 기록할 것.",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "items": [
     {
       "order": 1,
@@ -1027,9 +1027,10 @@
       "order": 111,
       "category": "postpartum",
       "slug": "child-allowance",
-      "title": "아동수당 신청 방법과 지급일",
+      "title": "아동수당 신청 방법과 지급일 — 만 9세 미만 대상과 지역별 금액",
       "keywords": "",
-      "status": "pending"
+      "status": "published",
+      "published_at": "2026-12-08"
     },
     {
       "order": 112,
