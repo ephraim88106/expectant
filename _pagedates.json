@@ -209,6 +209,12 @@
   "published": "2026-10-11",
   "v": 2
  },
+ "guide/health/early-pregnancy-checkup.html": {
+  "hash": "8a13ecee7a326de0d2f16505cbfd9e13e456693074c278e5af2572885b1dc22c",
+  "modified": "2026-12-10",
+  "published": "2026-12-10",
+  "v": 2
+ },
  "guide/health/exercise-travel.html": {
   "hash": "b80314e4d687a57e0edaa04984e4d66177f01eff0365cfc7521d8a2489c5c8e1",
   "modified": "2026-08-10",
@@ -258,8 +264,8 @@
   "v": 2
  },
  "guide/health/gestational-sac.html": {
-  "hash": "909211fd0d6d5e3df1e36c5904315b34755b2194e911a0d140daa17e22f4aaf4",
-  "modified": "2026-12-03",
+  "hash": "7efaa4db37968d010169dc9998b6bb762d0313782577c98e27bbaebcbf8df891",
+  "modified": "2026-12-10",
   "published": "2026-12-03",
   "v": 2
  },
@@ -288,8 +294,8 @@
   "v": 2
  },
  "guide/health/index.html": {
-  "hash": "97f03cb20a80b8f36657cc1d3e4b503010237a11e70ad5444f1be3cefc5ce714",
-  "modified": "2026-12-04",
+  "hash": "219882f718272a99fe3ffff3daae0855dfcfae7d75661d873396635dd58a6324",
+  "modified": "2026-12-10",
   "published": "2026-07-25",
   "v": 2
  },
@@ -444,8 +450,8 @@
   "v": 2
  },
  "guide/index.html": {
-  "hash": "c2deae8513714980355fe86f4cbd19ea00178d14786b7c51ffda23e1a0cc8f2f",
-  "modified": "2026-12-08",
+  "hash": "3cad8c830a671e318a15b6a327aece936b43bbd02ff583d96b86a02908664fa9",
+  "modified": "2026-12-10",
   "published": "2026-07-25",
   "v": 2
  },
