@@ -450,8 +450,8 @@
   "v": 2
  },
  "guide/index.html": {
-  "hash": "3cad8c830a671e318a15b6a327aece936b43bbd02ff583d96b86a02908664fa9",
-  "modified": "2026-12-10",
+  "hash": "f49546f00d1a33ab57cbded0e7306a7337825c27309e8e04433c711a5e637616",
+  "modified": "2026-12-11",
   "published": "2026-07-25",
   "v": 2
  },
@@ -492,8 +492,8 @@
   "v": 2
  },
  "guide/postpartum/child-allowance.html": {
-  "hash": "67606b3c082ae9dbed98f5f5a586549d81e40e50ac24cd7112e4e0986c7c7b1a",
-  "modified": "2026-12-08",
+  "hash": "c5a6001500576076f371665e175bb8e111d7f408a5bb108e711106f0de641a09",
+  "modified": "2026-12-11",
   "published": "2026-12-08",
   "v": 2
  },
@@ -516,8 +516,8 @@
   "v": 2
  },
  "guide/postpartum/index.html": {
-  "hash": "906cb141867258c84051288f22d06338b4cae5597c58daa45347e6ecc1dac6f5",
-  "modified": "2026-12-08",
+  "hash": "16f0e7e9cca18e1a8fb725c6792ff1f6d6b8719ccd5fddc9e2fd4f7c001ee02a",
+  "modified": "2026-12-11",
   "published": "2026-07-25",
   "v": 2
  },
@@ -537,6 +537,12 @@
   "hash": "a541004ce32b675e06a6fd6f2bd8c61c20c9d37df6ede5c6a0034833415ff2d8",
   "modified": "2026-12-06",
   "published": "2026-12-05",
+  "v": 2
+ },
+ "guide/postpartum/newborn-burping.html": {
+  "hash": "f16a1d8b88cfa5ce15513ca07f8c746b8ca8ae4c98e11e01e5546237ac4d29f4",
+  "modified": "2026-12-11",
+  "published": "2026-12-11",
   "v": 2
  },
  "guide/postpartum/newborn-feeding-amount.html": {
