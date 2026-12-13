@@ -450,8 +450,8 @@
   "v": 2
  },
  "guide/index.html": {
-  "hash": "f49546f00d1a33ab57cbded0e7306a7337825c27309e8e04433c711a5e637616",
-  "modified": "2026-12-11",
+  "hash": "a6f238e0e44a111fd0d2aef6ce6acfe6529672e101fcb7499911f360f05aace4",
+  "modified": "2026-12-13",
   "published": "2026-07-25",
   "v": 2
  },
@@ -516,8 +516,8 @@
   "v": 2
  },
  "guide/postpartum/index.html": {
-  "hash": "16f0e7e9cca18e1a8fb725c6792ff1f6d6b8719ccd5fddc9e2fd4f7c001ee02a",
-  "modified": "2026-12-11",
+  "hash": "594dd79a76d555202d4c05cd375a1ad27c941e8b5e4faf1c4ea68d6a607ab3b7",
+  "modified": "2026-12-13",
   "published": "2026-07-25",
   "v": 2
  },
@@ -540,8 +540,8 @@
   "v": 2
  },
  "guide/postpartum/newborn-burping.html": {
-  "hash": "f16a1d8b88cfa5ce15513ca07f8c746b8ca8ae4c98e11e01e5546237ac4d29f4",
-  "modified": "2026-12-11",
+  "hash": "65b8a8f7ee3bf1dfabbc5f6a74b732c52c25d5fe67b6b8a7c02ee18779e3068a",
+  "modified": "2026-12-13",
   "published": "2026-12-11",
   "v": 2
  },
@@ -555,6 +555,12 @@
   "hash": "dd86d3727e6afef49985e989080e88843970adb5d71089b373b39936100b217c",
   "modified": "2026-11-06",
   "published": "2026-11-04",
+  "v": 2
+ },
+ "guide/postpartum/newborn-temperature.html": {
+  "hash": "220f51ac849f86d7135621f6f9c9adc02924ab979a27ee17f12589ef6fd49225",
+  "modified": "2026-12-13",
+  "published": "2026-12-13",
   "v": 2
  },
  "guide/postpartum/newborn-umbilical-cord.html": {
