@@ -1,6 +1,6 @@
 {
   "_comment": "매일 21:00(KST) 자동 발행 대기열. status가 pending인 것 중 order가 가장 작은 항목을 발행한다. 발행 후 status를 published로 바꾸고 published_at을 기록할 것.",
-  "updated": "2026-12-13",
+  "updated": "2026-12-16",
   "items": [
     {
       "order": 1,
@@ -1060,12 +1060,13 @@
       "published_at": "2026-12-13"
     },
     {
-      "order": 115,
-      "category": "postpartum",
-      "slug": "newborn-stool-color",
-      "title": "아기 변 색깔 정리 — 태변·녹변 변화와 흰색·붉은 변 차이",
+      "order": 116,
+      "category": "birth",
+      "slug": "pregnancy-reduced-hours",
+      "title": "임신기 근로시간 단축 신청 방법 — 12주 이내·36주 이후 하루 2시간과 임금",
       "keywords": "",
-      "status": "pending"
+      "status": "published",
+      "published_at": "2026-12-16"
     }
   ]
 }

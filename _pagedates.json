@@ -72,8 +72,8 @@
   "v": 2
  },
  "guide/birth/index.html": {
-  "hash": "693f79e523c27d2c695271d560feef85f780de16c4c2341db47a8f402421c0b2",
-  "modified": "2026-12-03",
+  "hash": "bbbe4a82d11da2869ac871dea33f23e218ee0576762c2fcd34723d08b12e1178",
+  "modified": "2026-12-16",
   "published": "2026-07-25",
   "v": 2
  },
@@ -107,6 +107,12 @@
   "published": "2026-09-25",
   "v": 2
  },
+ "guide/birth/pregnancy-reduced-hours.html": {
+  "hash": "dc2afef83b5446deb64821be0edbcdb4b90708b1675525d8ad157d7d99b1f575",
+  "modified": "2026-12-16",
+  "published": "2026-12-16",
+  "v": 2
+ },
  "guide/birth/preterm-labor.html": {
   "hash": "e6f39d25e4ed665499415ffdbb47103063364911246a4171cde6b212b2afd071",
   "modified": "2026-08-19",
@@ -114,8 +120,8 @@
   "v": 2
  },
  "guide/birth/short-cervix.html": {
-  "hash": "f251ffc0582c27a8d2a2c65aa21908d15305676cf4bd26cf4b3a4b008b58f9c0",
-  "modified": "2026-11-20",
+  "hash": "7725e2d8fbfb468d4fd70526127b2bbccc66b2442a44e21f3e7f05421df4ebb2",
+  "modified": "2026-12-16",
   "published": "2026-11-20",
   "v": 2
  },
@@ -450,8 +456,8 @@
   "v": 2
  },
  "guide/index.html": {
-  "hash": "a6f238e0e44a111fd0d2aef6ce6acfe6529672e101fcb7499911f360f05aace4",
-  "modified": "2026-12-13",
+  "hash": "5d6ebf835c7e5792f327068a7402497da7414fa2ef4f83d34ca92fd4226643c2",
+  "modified": "2026-12-16",
   "published": "2026-07-25",
   "v": 2
  },
@@ -517,7 +523,7 @@
  },
  "guide/postpartum/index.html": {
   "hash": "594dd79a76d555202d4c05cd375a1ad27c941e8b5e4faf1c4ea68d6a607ab3b7",
-  "modified": "2026-12-13",
+  "modified": "2026-12-16",
   "published": "2026-07-25",
   "v": 2
  },
@@ -559,7 +565,7 @@
  },
  "guide/postpartum/newborn-temperature.html": {
   "hash": "220f51ac849f86d7135621f6f9c9adc02924ab979a27ee17f12589ef6fd49225",
-  "modified": "2026-12-13",
+  "modified": "2026-12-16",
   "published": "2026-12-13",
   "v": 2
  },
