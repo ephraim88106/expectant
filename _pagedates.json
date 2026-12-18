@@ -216,9 +216,15 @@
   "v": 2
  },
  "guide/health/early-pregnancy-checkup.html": {
-  "hash": "8a13ecee7a326de0d2f16505cbfd9e13e456693074c278e5af2572885b1dc22c",
-  "modified": "2026-12-10",
+  "hash": "ebfd8924ac0af4a5a5bbae8e9b4b39967b86cc358640f4949c11024a90bee925",
+  "modified": "2026-12-18",
   "published": "2026-12-10",
+  "v": 2
+ },
+ "guide/health/ectopic-pregnancy.html": {
+  "hash": "12fbc06aaa67f6670afac96d8d5e2b2b10b691d05edb810f84659b5cd631ddb8",
+  "modified": "2026-12-18",
+  "published": "2026-12-18",
   "v": 2
  },
  "guide/health/exercise-travel.html": {
@@ -300,8 +306,8 @@
   "v": 2
  },
  "guide/health/index.html": {
-  "hash": "219882f718272a99fe3ffff3daae0855dfcfae7d75661d873396635dd58a6324",
-  "modified": "2026-12-10",
+  "hash": "002f2434bd7adf34d23d3d11c92c1c3d874838d70e3ef4df792750b492c3805f",
+  "modified": "2026-12-18",
   "published": "2026-07-25",
   "v": 2
  },
@@ -456,8 +462,8 @@
   "v": 2
  },
  "guide/index.html": {
-  "hash": "5d6ebf835c7e5792f327068a7402497da7414fa2ef4f83d34ca92fd4226643c2",
-  "modified": "2026-12-16",
+  "hash": "53f3d338d59b9f9f4de82df042f7965ef84cd5f0c1672b83a8946b02eee9a665",
+  "modified": "2026-12-18",
   "published": "2026-07-25",
   "v": 2
  },
