@@ -306,8 +306,8 @@
   "v": 2
  },
  "guide/health/index.html": {
-  "hash": "002f2434bd7adf34d23d3d11c92c1c3d874838d70e3ef4df792750b492c3805f",
-  "modified": "2026-12-18",
+  "hash": "5ba67b7246b8e8a216f8dcbd21fabac1215961e18f1f060c782e3769982a117e",
+  "modified": "2026-12-19",
   "published": "2026-07-25",
   "v": 2
  },
@@ -462,8 +462,8 @@
   "v": 2
  },
  "guide/index.html": {
-  "hash": "53f3d338d59b9f9f4de82df042f7965ef84cd5f0c1672b83a8946b02eee9a665",
-  "modified": "2026-12-18",
+  "hash": "c28cf807075a2e75bad0680249ccaa346e3053bb5e856074c9ddf0a4329b2c62",
+  "modified": "2026-12-19",
   "published": "2026-07-25",
   "v": 2
  },
@@ -528,8 +528,8 @@
   "v": 2
  },
  "guide/postpartum/index.html": {
-  "hash": "594dd79a76d555202d4c05cd375a1ad27c941e8b5e4faf1c4ea68d6a607ab3b7",
-  "modified": "2026-12-16",
+  "hash": "1f3cb9d7c3a71f6326f08b4319f77865b924a5730ee68f368d6d9fbe1e9dce17",
+  "modified": "2026-12-19",
   "published": "2026-07-25",
   "v": 2
  },
@@ -569,9 +569,15 @@
   "published": "2026-11-04",
   "v": 2
  },
+ "guide/postpartum/newborn-stool-color.html": {
+  "hash": "51fd33d686bee9c54998d7298e2b41d852b03323cc9434337f1e039b10ff6f58",
+  "modified": "2026-12-19",
+  "published": "2026-12-19",
+  "v": 2
+ },
  "guide/postpartum/newborn-temperature.html": {
-  "hash": "220f51ac849f86d7135621f6f9c9adc02924ab979a27ee17f12589ef6fd49225",
-  "modified": "2026-12-16",
+  "hash": "ba095447630a426b8d6ad78a1f02ad7cd7363c5bfb93021038d2fb2f35df4e5c",
+  "modified": "2026-12-19",
   "published": "2026-12-13",
   "v": 2
  },

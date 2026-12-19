@@ -1,6 +1,6 @@
 {
   "_comment": "매일 21:00(KST) 자동 발행 대기열. status가 pending인 것 중 order가 가장 작은 항목을 발행한다. 발행 후 status를 published로 바꾸고 published_at을 기록할 것.",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "items": [
     {
       "order": 1,
@@ -1076,6 +1076,55 @@
       "keywords": "",
       "status": "published",
       "published_at": "2026-12-18"
+    },
+    {
+      "order": 118,
+      "category": "postpartum",
+      "slug": "newborn-stool-color",
+      "title": "신생아 변 색깔 — 태변·모유·분유 변 차이와 흰색·회색 변 확인",
+      "keywords": "신생아 변 색깔,태변,담도폐쇄증",
+      "status": "published",
+      "published_at": "2026-12-19"
+    },
+    {
+      "order": 119,
+      "category": "postpartum",
+      "slug": "newborn-sleep",
+      "title": "신생아 수면 시간과 패턴 — 낮밤 구분 시기와 깨워서 먹일 기준",
+      "keywords": "",
+      "status": "pending"
+    },
+    {
+      "order": 120,
+      "category": "health",
+      "slug": "pregnancy-air-travel",
+      "title": "임산부 비행기 탑승 가능 시기 — 주수별 항공사 기준과 진단서",
+      "keywords": "",
+      "status": "pending"
+    },
+    {
+      "order": 121,
+      "category": "postpartum",
+      "slug": "formula-preparation",
+      "title": "분유 타는 방법 — 물 온도·농도와 남은 분유 폐기 기준",
+      "keywords": "",
+      "status": "pending"
+    },
+    {
+      "order": 122,
+      "category": "health",
+      "slug": "pregnancy-hiccup-spotting-rest",
+      "title": "임산부 입원 검사 — 절대안정 기준과 입원 비용",
+      "keywords": "",
+      "status": "pending"
+    },
+    {
+      "order": 123,
+      "category": "postpartum",
+      "slug": "newborn-eye-discharge",
+      "title": "신생아 눈곱 원인과 닦는 법 — 눈물길 막힘과 병원 가야 하는 경우",
+      "keywords": "",
+      "status": "pending"
     }
   ]
 }
