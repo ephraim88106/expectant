@@ -1,6 +1,6 @@
 {
   "_comment": "매일 21:00(KST) 자동 발행 대기열. status가 pending인 것 중 order가 가장 작은 항목을 발행한다. 발행 후 status를 published로 바꾸고 published_at을 기록할 것.",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "items": [
     {
       "order": 1,
@@ -1092,7 +1092,8 @@
       "slug": "newborn-sleep",
       "title": "신생아 수면 시간과 패턴 — 낮밤 구분 시기와 깨워서 먹일 기준",
       "keywords": "",
-      "status": "pending"
+      "status": "published",
+      "published_at": "2026-12-20"
     },
     {
       "order": 120,

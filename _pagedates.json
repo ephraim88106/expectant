@@ -462,8 +462,8 @@
   "v": 2
  },
  "guide/index.html": {
-  "hash": "c28cf807075a2e75bad0680249ccaa346e3053bb5e856074c9ddf0a4329b2c62",
-  "modified": "2026-12-19",
+  "hash": "5482ae2b8d47c539704cf21ce89c7de85ff492d57eaf23355b81542f97216c95",
+  "modified": "2026-12-20",
   "published": "2026-07-25",
   "v": 2
  },
@@ -528,8 +528,8 @@
   "v": 2
  },
  "guide/postpartum/index.html": {
-  "hash": "1f3cb9d7c3a71f6326f08b4319f77865b924a5730ee68f368d6d9fbe1e9dce17",
-  "modified": "2026-12-19",
+  "hash": "5cfb4eef301db21d793dbc6e693e8713d3864ff4e39a1a5c4c268da4ce2f0e2c",
+  "modified": "2026-12-20",
   "published": "2026-07-25",
   "v": 2
  },
@@ -569,9 +569,15 @@
   "published": "2026-11-04",
   "v": 2
  },
+ "guide/postpartum/newborn-sleep.html": {
+  "hash": "5083662ee384fca73082400e1470b049cac743908bb330ae641fff468ecc5acf",
+  "modified": "2026-12-20",
+  "published": "2026-12-20",
+  "v": 2
+ },
  "guide/postpartum/newborn-stool-color.html": {
-  "hash": "51fd33d686bee9c54998d7298e2b41d852b03323cc9434337f1e039b10ff6f58",
-  "modified": "2026-12-19",
+  "hash": "d163601602e7b7051a2b93a1d045b3f959b474f7721ad8c4dd5f67b507b980d8",
+  "modified": "2026-12-20",
   "published": "2026-12-19",
   "v": 2
  },
