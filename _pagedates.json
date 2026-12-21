@@ -222,8 +222,8 @@
   "v": 2
  },
  "guide/health/ectopic-pregnancy.html": {
-  "hash": "12fbc06aaa67f6670afac96d8d5e2b2b10b691d05edb810f84659b5cd631ddb8",
-  "modified": "2026-12-18",
+  "hash": "0af57c1e903806dc464eb1c06a57d577d7e7e920f0720a1565cbadbc50c82627",
+  "modified": "2026-12-21",
   "published": "2026-12-18",
   "v": 2
  },
@@ -306,8 +306,8 @@
   "v": 2
  },
  "guide/health/index.html": {
-  "hash": "5ba67b7246b8e8a216f8dcbd21fabac1215961e18f1f060c782e3769982a117e",
-  "modified": "2026-12-19",
+  "hash": "ff7074bbe45971efbcf852711f2f25919b17623845bde3f0efb85d3343583786",
+  "modified": "2026-12-21",
   "published": "2026-07-25",
   "v": 2
  },
@@ -345,6 +345,12 @@
   "hash": "d32060cfe9f8936273b2b43f58b61ffe0b5e80152eb188611d1f562836779d2f",
   "modified": "2026-12-03",
   "published": "2026-11-27",
+  "v": 2
+ },
+ "guide/health/pregnancy-air-travel.html": {
+  "hash": "2319d5cad88246a285a55a1f17b4ed9a806adead5a59567ab7e589ff6fa5aed5",
+  "modified": "2026-12-21",
+  "published": "2026-12-21",
   "v": 2
  },
  "guide/health/pregnancy-discharge.html": {
@@ -462,8 +468,8 @@
   "v": 2
  },
  "guide/index.html": {
-  "hash": "5482ae2b8d47c539704cf21ce89c7de85ff492d57eaf23355b81542f97216c95",
-  "modified": "2026-12-20",
+  "hash": "08baa44b51fc4cfa241d39b457ffb36c73de0655605853551651c8cf77d6b571",
+  "modified": "2026-12-21",
   "published": "2026-07-25",
   "v": 2
  },

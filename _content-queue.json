@@ -1,6 +1,6 @@
 {
   "_comment": "매일 21:00(KST) 자동 발행 대기열. status가 pending인 것 중 order가 가장 작은 항목을 발행한다. 발행 후 status를 published로 바꾸고 published_at을 기록할 것.",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "items": [
     {
       "order": 1,
@@ -1099,9 +1099,10 @@
       "order": 120,
       "category": "health",
       "slug": "pregnancy-air-travel",
-      "title": "임산부 비행기 탑승 가능 시기 — 주수별 항공사 기준과 진단서",
-      "keywords": "",
-      "status": "pending"
+      "title": "비행기 탑승 가능 주수 — 항공사별 서약서·진단서 준비 순서와 제한",
+      "keywords": "임산부 비행기,임산부 비행기 탑승 주수,임산부 진단서",
+      "status": "published",
+      "published_at": "2026-12-21"
     },
     {
       "order": 121,
