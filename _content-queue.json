@@ -1,6 +1,6 @@
 {
   "_comment": "매일 21:00(KST) 자동 발행 대기열. status가 pending인 것 중 order가 가장 작은 항목을 발행한다. 발행 후 status를 published로 바꾸고 published_at을 기록할 것.",
-  "updated": "2026-12-21",
+  "updated": "2026-12-23",
   "items": [
     {
       "order": 1,
@@ -1110,7 +1110,8 @@
       "slug": "formula-preparation",
       "title": "분유 타는 방법 — 물 온도·농도와 남은 분유 폐기 기준",
       "keywords": "",
-      "status": "pending"
+      "status": "published",
+      "published_at": "2026-12-23"
     },
     {
       "order": 122,

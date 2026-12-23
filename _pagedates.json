@@ -468,8 +468,8 @@
   "v": 2
  },
  "guide/index.html": {
-  "hash": "08baa44b51fc4cfa241d39b457ffb36c73de0655605853551651c8cf77d6b571",
-  "modified": "2026-12-21",
+  "hash": "acbb9c799b7f485648d18a6fc0b561af2df6f4bcbe2bac2884d7b578584d6e0d",
+  "modified": "2026-12-23",
   "published": "2026-07-25",
   "v": 2
  },
@@ -527,6 +527,12 @@
   "published": "2026-11-22",
   "v": 2
  },
+ "guide/postpartum/formula-preparation.html": {
+  "hash": "0e49a0228cc30b623407e018d0ed2cb7d7f8f9b48b71e388ea27b70d5fef3bad",
+  "modified": "2026-12-23",
+  "published": "2026-12-23",
+  "v": 2
+ },
  "guide/postpartum/hair-loss.html": {
   "hash": "390fbf1eb66869a52a79586794aee08c68753821e8823389b24572619faa422f",
   "modified": "2026-08-20",
@@ -534,8 +540,8 @@
   "v": 2
  },
  "guide/postpartum/index.html": {
-  "hash": "5cfb4eef301db21d793dbc6e693e8713d3864ff4e39a1a5c4c268da4ce2f0e2c",
-  "modified": "2026-12-20",
+  "hash": "a987b83f73ce5700a67f20b8c9b8b076fe2b349c3aef4f9b944379db6a146ffd",
+  "modified": "2026-12-23",
   "published": "2026-07-25",
   "v": 2
  },
@@ -576,8 +582,8 @@
   "v": 2
  },
  "guide/postpartum/newborn-sleep.html": {
-  "hash": "5083662ee384fca73082400e1470b049cac743908bb330ae641fff468ecc5acf",
-  "modified": "2026-12-20",
+  "hash": "8168c9433c1844d4efd24f9ff6dd726fc1b0d79e575f64efda3db641c130e781",
+  "modified": "2026-12-23",
   "published": "2026-12-20",
   "v": 2
  },
